@@ -61,15 +61,8 @@ Two cars are in test at a time. The next one is picked from the "data wanted" ro
 
 ## Before you install
 
-- **AEB is off while openpilot longitudinal is on.** Automatic emergency braking, and EyeSight's
-  other collision features, do not act while the alpha longitudinal toggle is enabled. Stay ready
-  to brake.
-- **EyeSight can fault.** If the car dislikes a command, cruise and steering assist may switch off
-  until you park, turn the car off, and open the driver's door for about ten seconds.
-- **Installing erases drives that have not uploaded.** Let anything you want to keep finish
-  uploading in comma connect first.
-- **You are the safety system.** This is not a product. Drive it the way you would supervise any
-  alpha software.
+Read the [disclaimers](DISCLAIMERS.md). The short version: this is experimental, and AEB is off
+while openpilot longitudinal is on.
 
 ## Installing
 
