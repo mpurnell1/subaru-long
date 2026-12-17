@@ -120,4 +120,5 @@ Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller
 port. Stock driving data comes from owners and from comma's public
 [commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
 
-The code on these branches is written with the help of an LLM and reviewed and driven by a human.
+The code on these branches is written with the help of an LLM and reviewed and driven by humans
+(including possibly you!).
