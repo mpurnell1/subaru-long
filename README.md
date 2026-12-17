@@ -15,25 +15,25 @@ Every car marked **Ready** installs the same branch:
 
 | Model | Years | Longitudinal | Notes |
 |---|---|---|---|
-| Ascent | 2019-21 | Ready, untuned | Runs on the Crosstrek's numbers |
-| Ascent | 2023+ | Blocked | Needs extra hardware |
-| Crosstrek, XV | 2018-19 | Ready, untuned | Runs on the 2020-23 Crosstrek's numbers |
-| Crosstrek, XV | 2020-23 | Ready, tuned | Measured on a 2021 Crosstrek |
-| Crosstrek | 2024+ | Blocked | Needs extra hardware |
+| Ascent | 2019-21 | Ready, untuned | Crosstrek tune |
+| Ascent | 2023+ | Blocked | |
+| Crosstrek, XV | 2018-19 | Ready, untuned | 2020-23 Crosstrek tune |
+| Crosstrek, XV | 2020-23 | Ready, tuned | |
+| Crosstrek | 2024+ | Blocked | |
 | Crosstrek Hybrid | 2020 | Not supported | |
-| Forester | 2017-18 | Data wanted | Not started |
-| Forester | 2019-21 | Ready, tuned | Measured on a 2021 Forester, driven daily |
-| Forester | 2022-24 | In test | First drives, both flavors |
+| Forester | 2017-18 | Data wanted | |
+| Forester | 2019-21 | Ready, tuned | |
+| Forester | 2022-24 | In test | sunnypilot and stock |
 | Forester Hybrid | 2020 | Not supported | |
-| Impreza | 2017-19 | Ready, untuned | Runs on the Crosstrek's numbers |
-| Impreza | 2020-22 | Ready, tuned | Shares the Crosstrek's tune, not yet driven on an Impreza |
-| Impreza | 2024+ | Blocked | Needs extra hardware |
-| Legacy | 2015-18 | Data wanted | Not started |
-| Legacy | 2020-22 | Blocked | Needs extra hardware |
-| Outback | 2015-17 | Data wanted | Not started |
-| Outback | 2018-19 | In test | First drives, sunnypilot only for now |
-| Outback | 2020-22 | Blocked | Needs extra hardware |
-| Outback | 2023+ | Blocked | Needs extra hardware |
+| Impreza | 2017-19 | Ready, untuned | Crosstrek tune |
+| Impreza | 2020-22 | Ready, tuned | Crosstrek tune |
+| Impreza | 2024+ | Blocked | |
+| Legacy | 2015-18 | Data wanted | |
+| Legacy | 2020-22 | Blocked | |
+| Outback | 2015-17 | Data wanted | |
+| Outback | 2018-19 | In test | sunnypilot |
+| Outback | 2020-22 | Blocked | |
+| Outback | 2023+ | Blocked | |
 
 What the statuses mean:
 
