@@ -14,37 +14,39 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | Outback 2018-19, in test | `mpurnell1/subaru-preglobal-long` | `mpurnell1/subaru-preglobal-long-op` |
 | Forester 2022-24, in test | `mpurnell1/subaru-forester22-long` | `mpurnell1/subaru-forester22-long-op` |
 
-| Model | Years | Longitudinal | AEB | Notes |
-|---|---|---|---|---|
-| Ascent | 2019-21 | Ready, untuned | Off | Crosstrek tune |
-| Ascent | 2023+ | Blocked |  |  |
-| Crosstrek, XV | 2018-19 | Ready, untuned | Off | 2020-23 Crosstrek tune |
-| Crosstrek, XV | 2020-23 | Ready, tuned | Off |  |
-| Crosstrek | 2024+ | Blocked |  |  |
-| Crosstrek Hybrid | 2020 | Not supported |  |  |
-| Forester | 2017-18 | Data wanted |  |  |
-| Forester | 2019-21 | Ready, tuned | Off, or experimental |  |
-| Forester | 2022-24 | In test | Off | |
-| Forester Hybrid | 2020 | Not supported |  |  |
-| Impreza | 2017-19 | Ready, untuned | Off | Crosstrek tune |
-| Impreza | 2020-22 | Ready, tuned | Off | Crosstrek tune |
-| Impreza | 2024+ | Blocked |  |  |
-| Legacy | 2015-18 | Data wanted |  |  |
-| Legacy | 2020-22 | Blocked |  |  |
-| Outback | 2015-17 | Data wanted |  |  |
-| Outback | 2018-19 | In test | Off | |
-| Outback | 2020-22 | Blocked |  |  |
-| Outback | 2023+ | Blocked |  |  |
+| Model | Years | Longitudinal | Tuned | AEB | Notes |
+|---|---|---|:-:|---|---|
+| Ascent | 2019-21 | Ready | ⬜ | Off | Crosstrek tune |
+| Ascent | 2023+ | Blocked |  |  |  |
+| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune |
+| Crosstrek, XV | 2020-23 | Ready | ✅ | Off |  |
+| Crosstrek | 2024+ | Blocked |  |  |  |
+| Crosstrek Hybrid | 2020 | Not supported |  |  |  |
+| Forester | 2017-18 | Data wanted |  |  |  |
+| Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
+| Forester | 2022-24 | In test | ⬜ | Off | 2019-21 Forester tune |
+| Forester Hybrid | 2020 | Not supported |  |  |  |
+| Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune |
+| Impreza | 2020-22 | Ready | ✅ | Off | Crosstrek tune |
+| Impreza | 2024+ | Blocked |  |  |  |
+| Legacy | 2015-18 | Data wanted |  |  |  |
+| Legacy | 2020-22 | Blocked |  |  |  |
+| Outback | 2015-17 | Data wanted |  |  |  |
+| Outback | 2018-19 | In test | ⬜ | Off | 2019-21 Forester tune |
+| Outback | 2020-22 | Blocked |  |  |  |
+| Outback | 2023+ | Blocked |  |  |  |
 
 What the statuses mean:
 
-- **Ready, tuned**: gas and brake are fitted to this car from stock EyeSight driving data.
-- **Ready, untuned**: enabled on another car's numbers. Expect it to feel a little off.
+- **Ready**: openpilot longitudinal works on this car.
 - **In test**: a first build exists and is being driven by its first owners.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
 - **Not supported**: no work planned.
+
+**Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
+Unchecked, the car runs on the tune named in the notes and can feel a little off.
 
 What the AEB column means:
 
