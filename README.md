@@ -24,7 +24,7 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Data wanted |  |  |  |
 | Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
-| Forester | 2022-24 | In test | ⬜ | Off | 2019-21 Forester tune |
+| Forester | 2022-24 | In test | ⬜ | Off | Own tune from a stock drive, not driven yet |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
 | Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune, no drives reported yet |
 | Impreza | 2020-22 | Ready | ✅ | Off | Crosstrek tune |
