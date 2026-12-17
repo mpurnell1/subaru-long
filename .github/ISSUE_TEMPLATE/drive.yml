@@ -4,7 +4,7 @@ labels: ["drive"]
 body:
   - type: markdown
     attributes:
-      value: Upload all logs for the drive first. The sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916) guide shows how, and how to share it.
+      value: "[How to upload and share a drive](https://github.com/mpurnell1/subaru-long/blob/main/SHARING.md)"
   - type: input
     id: car
     attributes:
@@ -22,11 +22,11 @@ body:
     validations:
       required: true
   - type: input
-    id: drive
+    id: route
     attributes:
-      label: Drive
-      description: The date and start time if you shared your device privately, or the route ID. This issue is public and a route ID includes your device ID.
-      placeholder: Dec 16, 5:40 PM
+      label: Route
+      description: "The route ID of a public drive, from More info in comma connect. See [how to share a drive](https://github.com/mpurnell1/subaru-long/blob/main/SHARING.md), including the private option."
+      placeholder: 77611a1fac303767/000003c7--a24cb1be14
     validations:
       required: true
   - type: textarea
