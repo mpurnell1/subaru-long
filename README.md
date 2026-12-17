@@ -13,8 +13,6 @@ Every car is built in both flavors. Cars marked **Ready** install:
 | sunnypilot | `mpurnell1/subaru-long` |
 | stock openpilot | `mpurnell1/subaru-long-op` |
 
-Cars in test are by invitation.
-
 | Model | Years | Longitudinal | Notes |
 |---|---|---|---|
 | Ascent | 2019-21 | Ready, untuned | Crosstrek tune |
@@ -41,7 +39,7 @@ What the statuses mean:
 
 - **Ready, tuned**: gas and brake are fitted to this car from stock EyeSight driving data.
 - **Ready, untuned**: enabled on another car's numbers. Expect it to feel a little off.
-- **In test**: a first build exists and one or two owners are driving it. Ask before installing.
+- **In test**: a first build exists and is being driven by its first owners.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
