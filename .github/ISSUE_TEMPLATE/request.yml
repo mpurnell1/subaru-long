@@ -1,0 +1,74 @@
+name: Request
+description: Try it on your car, or ask for your car to be supported.
+title: "[Request] "
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: Check the status table in the README first. Blocked cars stay blocked until the hardware exists.
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: Model, year and trim.
+      placeholder: 2019 Outback 3.6R Limited
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Engine
+      placeholder: 2.5 or 3.6
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: comma device
+      options:
+        - comma four
+        - comma 3X
+        - comma three
+        - other
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: What you run today
+      description: Stock openpilot, sunnypilot, or a fork and its branch.
+    validations:
+      required: true
+  - type: dropdown
+    id: flavor
+    attributes:
+      label: Which flavor would you install
+      options:
+        - stock openpilot
+        - sunnypilot
+        - either
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: What you can do
+      options:
+        - Install a branch that already lists my car
+        - Share stock EyeSight drives so my car can be looked at
+        - Test a first build on my car
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Understood
+      options:
+        - label: AEB is off while openpilot longitudinal is on.
+          required: true
+        - label: This is experimental and I drive it at my own risk.
+          required: true

@@ -1,0 +1,71 @@
+name: Share a drive
+description: A stock EyeSight drive, or a drive on one of these branches.
+title: "[Drive] "
+labels: ["drive"]
+body:
+  - type: markdown
+    attributes:
+      value: Upload all logs for the drive in comma connect first. See "Sharing a drive" in the README.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of drive
+      options:
+        - Stock EyeSight doing gas and brake
+        - First drive on one of these branches
+        - A later drive on one of these branches
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: Model, year, trim and engine.
+      placeholder: 2023 Forester Wilderness 2.5
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Software and branch
+      placeholder: mpurnell1/subaru-long
+    validations:
+      required: true
+  - type: dropdown
+    id: sharing
+    attributes:
+      label: How it is shared
+      options:
+        - Privately, by sharing my device
+        - Public route
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: Route ID
+      description: For a private share, the route's date and time are enough.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contents
+    attributes:
+      label: What is in it
+      options:
+        - label: Highway with a car ahead
+        - label: Highway with no car ahead
+        - label: Stop-and-go traffic
+        - label: A complete stop and pulling away again
+        - label: Hills
+  - type: textarea
+    id: happened
+    attributes:
+      label: On a branch, what happened
+      description: Did EyeSight show a fault? Did it stop and pull away? How did gas and brake feel, and where in the drive?
+  - type: checkboxes
+    id: logs
+    attributes:
+      label: Logs
+      options:
+        - label: All logs for this drive are uploaded, not only the small ones.
+          required: true
