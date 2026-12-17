@@ -6,7 +6,7 @@ today. This is experimental software for people who are comfortable testing it.
 
 ## Status by car
 
-Every car is built in both flavors. Cars marked **Ready** install:
+Every car is built in both flavors, sunnypilot and stock openpilot (the `-op` name). Cars marked **Ready** install:
 
 | Flavor | Install |
 |---|---|
@@ -23,7 +23,7 @@ Every car is built in both flavors. Cars marked **Ready** install:
 | Crosstrek Hybrid | 2020 | Not supported | |
 | Forester | 2017-18 | Data wanted | |
 | Forester | 2019-21 | Ready, tuned | |
-| Forester | 2022-24 | In test | |
+| Forester | 2022-24 | In test | `subaru-forester22-long`, `subaru-forester22-long-op` |
 | Forester Hybrid | 2020 | Not supported | |
 | Impreza | 2017-19 | Ready, untuned | Crosstrek tune |
 | Impreza | 2020-22 | Ready, tuned | Crosstrek tune |
@@ -31,7 +31,7 @@ Every car is built in both flavors. Cars marked **Ready** install:
 | Legacy | 2015-18 | Data wanted | |
 | Legacy | 2020-22 | Blocked | |
 | Outback | 2015-17 | Data wanted | |
-| Outback | 2018-19 | In test | |
+| Outback | 2018-19 | In test | `subaru-preglobal-long`, `subaru-preglobal-long-op` |
 | Outback | 2020-22 | Blocked | |
 | Outback | 2023+ | Blocked | |
 
@@ -39,7 +39,7 @@ What the statuses mean:
 
 - **Ready, tuned**: gas and brake are fitted to this car from stock EyeSight driving data.
 - **Ready, untuned**: enabled on another car's numbers. Expect it to feel a little off.
-- **In test**: a first build exists and is being driven by its first owners.
+- **In test**: a first build exists and is being driven by its first owners. Its install names are in the notes, under `mpurnell1/`.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
