@@ -73,8 +73,7 @@ while openpilot longitudinal is on.
 
 ## Your first drive
 
-Pick a quiet road where you can reach cruise speed. EyeSight will not set cruise in a parking lot.
-Engage, follow a car to a complete stop if you can, and pull away again. Then share that drive,
+Pick a quiet road. Engage, follow a car to a complete stop if you can, and pull away again. Then share that drive,
 however it went.
 
 ## Sharing a drive
