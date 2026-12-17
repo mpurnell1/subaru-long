@@ -79,7 +79,8 @@ however it went.
 ## Sharing a drive
 
 Drives are how a car gets supported and tuned: stock EyeSight driving, and drives on these
-branches. [How to share one](SHARING.md).
+branches. Follow the sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916)
+guide, then open a [Share a drive](../../issues/new?template=drive.yml) issue with the route ID.
 
 ## Asking for your car
 

@@ -5,7 +5,7 @@ labels: ["drive"]
 body:
   - type: markdown
     attributes:
-      value: Follow [SHARING.md](../blob/main/SHARING.md) first, so all logs are uploaded and the drive is shared.
+      value: Follow the sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916) guide first, so all logs are uploaded and the drive is shared.
   - type: dropdown
     id: kind
     attributes:
