@@ -16,7 +16,7 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
-| Ascent | 2019-21 | Ready | ⬜ | Off | Crosstrek tune, no drives reported yet |
+| Ascent | 2019-21 | Ready | ⬜ | Off | Own tune from stock drives, not driven yet |
 | Ascent | 2023+ | Blocked |  |  |  |
 | Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune, no drives reported yet |
 | Crosstrek, XV | 2020-23 | Ready | ✅ | Off |  |
