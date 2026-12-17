@@ -6,34 +6,46 @@ today. This is experimental software for people who are comfortable testing it.
 
 ## Status by car
 
-| Car | Years | Status | sunnypilot | stock openpilot |
-|---|---|---|---|---|
-| Forester | 2019-21 | Tuned | `mpurnell1/subaru-long` | coming |
-| Crosstrek, XV | 2020-23 | Tuned | `mpurnell1/subaru-long` | coming |
-| Impreza | 2020-22 | Tuned on a Crosstrek, not yet driven on an Impreza | `mpurnell1/subaru-long` | coming |
-| Impreza | 2017-19 | Works, untuned | `mpurnell1/subaru-long` | coming |
-| Crosstrek, XV | 2018-19 | Works, untuned | `mpurnell1/subaru-long` | coming |
-| Ascent | 2019-21 | Works, untuned | `mpurnell1/subaru-long` | coming |
-| Outback | 2018-19 | In test, first drives | by invitation | not yet |
-| Forester | 2022-24 | In test, first drives | by invitation | by invitation |
-| Outback | 2015-17 | Not started, data wanted | | |
-| Forester | 2017-18 | Not started, data wanted | | |
-| Legacy | 2015-18 | Not started, data wanted | | |
-| Outback, Legacy | 2020-22 | Blocked, needs extra hardware | | |
-| Outback, Ascent | 2023 on | Blocked, needs extra hardware | | |
-| Crosstrek, Impreza | 2024 on | Blocked, needs extra hardware | | |
-| Crosstrek Hybrid, Forester Hybrid | 2020 | Not supported | | |
+Every car marked **Ready** installs the same branch:
+
+| | sunnypilot | stock openpilot |
+|---|---|---|
+| Ready cars | `mpurnell1/subaru-long` | coming |
+| Cars in test | by invitation | by invitation |
+
+| Model | Years | Longitudinal | Notes |
+|---|---|---|---|
+| Ascent | 2019-21 | Ready, untuned | Runs on the Crosstrek's numbers |
+| Ascent | 2023+ | Blocked | Needs extra hardware |
+| Crosstrek, XV | 2018-19 | Ready, untuned | Runs on the 2020-23 Crosstrek's numbers |
+| Crosstrek, XV | 2020-23 | Ready, tuned | Measured on a 2021 Crosstrek |
+| Crosstrek | 2024+ | Blocked | Needs extra hardware |
+| Crosstrek Hybrid | 2020 | Not supported | |
+| Forester | 2017-18 | Data wanted | Not started |
+| Forester | 2019-21 | Ready, tuned | Measured on a 2021 Forester, driven daily |
+| Forester | 2022-24 | In test | First drives, both flavors |
+| Forester Hybrid | 2020 | Not supported | |
+| Impreza | 2017-19 | Ready, untuned | Runs on the Crosstrek's numbers |
+| Impreza | 2020-22 | Ready, tuned | Shares the Crosstrek's tune, not yet driven on an Impreza |
+| Impreza | 2024+ | Blocked | Needs extra hardware |
+| Legacy | 2015-18 | Data wanted | Not started |
+| Legacy | 2020-22 | Blocked | Needs extra hardware |
+| Outback | 2015-17 | Data wanted | Not started |
+| Outback | 2018-19 | In test | First drives, sunnypilot only for now |
+| Outback | 2020-22 | Blocked | Needs extra hardware |
+| Outback | 2023+ | Blocked | Needs extra hardware |
 
 What the statuses mean:
 
-- **Tuned**: gas and brake are fitted to this car from stock EyeSight driving data.
-- **Works, untuned**: enabled on another car's numbers. Expect it to feel a little off.
-- **In test**: a first build exists and is being driven by one or two owners. Ask before installing.
-- **Not started, data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
-- **Blocked**: on these cars the comma can listen to the camera's gas and brake commands but cannot
+- **Ready, tuned**: gas and brake are fitted to this car from stock EyeSight driving data.
+- **Ready, untuned**: enabled on another car's numbers. Expect it to feel a little off.
+- **In test**: a first build exists and one or two owners are driving it. Ask before installing.
+- **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
+- **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
+- **Not supported**: no work planned.
 
-Two ports are in test at a time. The next car is picked from the "data wanted" rows that have data.
+Two cars are in test at a time. The next one is picked from the "data wanted" rows that have data.
 
 ## Before you install
 
