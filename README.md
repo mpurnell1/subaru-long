@@ -16,18 +16,18 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
-| Ascent | 2019-21 | Ready | ⬜ | Off | Own tune from stock drives, not driven yet |
+| Ascent | 2019-21 | Ready | ⬜ | Off, or experimental | Own tune from stock drives, not driven yet |
 | Ascent | 2023+ | Blocked |  |  |  |
-| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune, no drives reported yet |
-| Crosstrek, XV | 2020-23 | Ready | ✅ | Off |  |
+| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off, or experimental | 2020-23 Crosstrek tune, no drives reported yet |
+| Crosstrek, XV | 2020-23 | Ready | ✅ | Off, or experimental |  |
 | Crosstrek | 2024+ | Blocked |  |  |  |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Data wanted |  |  |  |
 | Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
 | Forester | 2022-24 | In test | ⬜ | Off | Own tune from a stock drive, not driven yet |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
-| Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune, no drives reported yet |
-| Impreza | 2020-22 | Ready | ✅ | Off | Crosstrek tune |
+| Impreza | 2017-19 | Ready | ⬜ | Off, or experimental | Crosstrek tune, no drives reported yet |
+| Impreza | 2020-22 | Ready | ✅ | Off, or experimental | Crosstrek tune |
 | Impreza | 2024+ | Blocked |  |  |  |
 | Legacy | 2015-18 | Data wanted |  |  |  |
 | Legacy | 2020-22 | Blocked |  |  |  |
@@ -55,7 +55,10 @@ AEB column:
 - **Experimental**: a second build keeps the camera's AEB and hands it the brakes when it calls for
   them: `mpurnell1/subaru-long-aeb` (sunnypilot) or `mpurnell1/subaru-long-aeb-op` (stock openpilot).
   On a 2021 Forester it gave the camera the brakes on five real activations, matching stock. A full
-  stop with no foot on the pedal has not been logged, and it has not been driven on any other car.
+  stop with no foot on the pedal has not been logged. On the other cars marked experimental it is the
+  same code, and their cameras raise the same collision alerts in comma's public drives (Impreza and
+  Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent:
+  six), but no activation has been logged on this build. A 2020 Ascent has driven it.
 
 ## Before you install
 
