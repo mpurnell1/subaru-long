@@ -16,9 +16,9 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
-| Ascent | 2019-21 | Ready | ⬜ | Off | Crosstrek tune |
+| Ascent | 2019-21 | Ready | ⬜ | Off | Crosstrek tune, no drives reported yet |
 | Ascent | 2023+ | Blocked |  |  |  |
-| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune |
+| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune, no drives reported yet |
 | Crosstrek, XV | 2020-23 | Ready | ✅ | Off |  |
 | Crosstrek | 2024+ | Blocked |  |  |  |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
@@ -26,7 +26,7 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
 | Forester | 2022-24 | In test | ⬜ | Off | 2019-21 Forester tune |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
-| Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune |
+| Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune, no drives reported yet |
 | Impreza | 2020-22 | Ready | ✅ | Off | Crosstrek tune |
 | Impreza | 2024+ | Blocked |  |  |  |
 | Legacy | 2015-18 | Data wanted |  |  |  |
@@ -36,19 +36,19 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | Outback | 2020-22 | Blocked |  |  |  |
 | Outback | 2023+ | Blocked |  |  |  |
 
-What the statuses mean:
+Key:
 
 - **Ready**: openpilot longitudinal works on this car.
 - **In test**: a first build exists for its first owners to drive.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
-- **Not supported**: no work planned.
+- **Not supported**: not yet supported by stock openpilot.
 
 **Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
 Unchecked, the car runs on the tune named in the notes and can feel a little off.
 
-What the AEB column means:
+AEB column:
 
 - **Off**: automatic emergency braking and EyeSight's other collision features do not act while
   openpilot longitudinal is on. They work normally with the toggle off.
@@ -86,6 +86,9 @@ branches. [How to share one](SHARING.md).
 
 Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a blocked
 car stays blocked until the hardware exists.
+
+A drive in dashcam mode still helps. The device records everything a port starts from, even on a
+car it can't control yet.
 
 ## How it works
 

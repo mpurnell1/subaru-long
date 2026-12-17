@@ -17,7 +17,7 @@ body:
     id: route
     attributes:
       label: Route
-      description: "The route ID of a public drive, from More info in comma connect. See [how to share a drive](https://github.com/mpurnell1/subaru-long/blob/main/SHARING.md), including the private option."
+      description: "The route ID of a public drive, from More info in comma connect. Sending it by DM? Type \"sent by DM\" here. See [how to share a drive](https://github.com/mpurnell1/subaru-long/blob/main/SHARING.md)."
       placeholder: 0123456789abcdef/00000012--a1b2c3d4e5
     validations:
       required: true

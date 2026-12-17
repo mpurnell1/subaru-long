@@ -18,8 +18,9 @@ Open **More info** and turn **Public access** on. Only this drive becomes visibl
 has its route ID, with its location, speed and times. If that matters to you, start and end the
 drive somewhere public. You can turn public access off again once the drive has been read.
 
-Don't want it public? Say so in your issue and I'll send you an email address to share your
-device with instead.
+Don't want the route ID posted publicly? Say so in your issue and DM it to me on
+[Discord](https://discord.com/users/393568333644955648) or the
+[sunnypilot forum](https://community.sunnypilot.ai/invites/4qBwznZT54) (mpurnell1).
 
 ## 4. Send the route ID
 
