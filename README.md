@@ -11,35 +11,35 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | | sunnypilot | stock openpilot |
 |---|---|---|
 | Ready cars | `mpurnell1/subaru-long` | `mpurnell1/subaru-long-op` |
-| Outback 2018-19, in test | `mpurnell1/subaru-preglobal-long` | `mpurnell1/subaru-preglobal-long-op` |
-| Forester 2022-24, in test | `mpurnell1/subaru-forester22-long` | `mpurnell1/subaru-forester22-long-op` |
+| Outback 2018-19, in progress | `mpurnell1/subaru-preglobal-long` | `mpurnell1/subaru-preglobal-long-op` |
+| Forester 2022-24, in progress | `mpurnell1/subaru-forester22-long` | `mpurnell1/subaru-forester22-long-op` |
 
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
-| Ascent | 2019-21 | Ready | ⬜ | Off, or experimental | Own tune from stock drives, not driven yet |
+| Ascent | 2019-21 | Ready | ⬜ | Experimental | Own tune from stock drives, not driven yet |
 | Ascent | 2023+ | Blocked |  |  |  |
-| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off, or experimental | 2020-23 Crosstrek tune, no drives reported yet |
-| Crosstrek, XV | 2020-23 | Ready | ✅ | Off, or experimental |  |
+| Crosstrek, XV | 2018-19 | Ready | ⬜ | Experimental | 2020-23 Crosstrek tune, no drives reported yet |
+| Crosstrek, XV | 2020-23 | Ready | ✅ | Experimental |  |
 | Crosstrek | 2024+ | Blocked |  |  |  |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Data wanted |  |  |  |
-| Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
-| Forester | 2022-24 | In test | ⬜ | Off | Own tune from a stock drive, not driven yet |
+| Forester | 2019-21 | Ready | ✅ | Experimental |  |
+| Forester | 2022-24 | In progress | ⬜ | Off | Own tune from a stock drive, not driven yet |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
-| Impreza | 2017-19 | Ready | ⬜ | Off, or experimental | Crosstrek tune, no drives reported yet |
-| Impreza | 2020-22 | Ready | ✅ | Off, or experimental | Crosstrek tune |
+| Impreza | 2017-19 | Ready | ⬜ | Experimental | Crosstrek tune, no drives reported yet |
+| Impreza | 2020-22 | Ready | ✅ | Experimental | Crosstrek tune |
 | Impreza | 2024+ | Blocked |  |  |  |
 | Legacy | 2015-18 | Data wanted |  |  |  |
 | Legacy | 2020-22 | Blocked |  |  |  |
 | Outback | 2015-17 | Data wanted |  |  |  |
-| Outback | 2018-19 | In test | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
+| Outback | 2018-19 | In progress | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
 | Outback | 2020-22 | Blocked |  |  |  |
 | Outback | 2023+ | Blocked |  |  |  |
 
 Key:
 
 - **Ready**: openpilot longitudinal works on this car.
-- **In test**: a first build exists for its first owners to drive.
+- **In progress**: a first build exists for its first owners to drive.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
@@ -48,11 +48,11 @@ Key:
 **Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
 Unchecked, the car runs on the tune named in the notes and can feel a little off.
 
-AEB column:
+AEB column, the most each car supports:
 
 - **Off**: automatic emergency braking and EyeSight's other collision features do not act while
   openpilot longitudinal is on. They work normally with the toggle off.
-- **Experimental**: a second build keeps the camera's AEB and hands it the brakes when it calls for
+- **Experimental**: the standard build has AEB off as above, and a second build keeps the camera's AEB and hands it the brakes when it calls for
   them: `mpurnell1/subaru-long-aeb` (sunnypilot) or `mpurnell1/subaru-long-aeb-op` (stock openpilot).
   On a 2021 Forester it gave the camera the brakes on five real activations, matching stock. A full
   stop with no foot on the pedal has not been logged. On the other cars marked experimental it is the
