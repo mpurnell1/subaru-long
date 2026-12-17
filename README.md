@@ -52,8 +52,9 @@ AEB column, the most each car supports:
 
 - **Off**: automatic emergency braking and EyeSight's other collision features do not act while
   openpilot longitudinal is on. They work normally with the toggle off.
-- **Experimental**: the standard build has AEB off as above, and a second build keeps the camera's AEB and hands it the brakes when it calls for
-  them: `mpurnell1/subaru-long-aeb` (sunnypilot) or `mpurnell1/subaru-long-aeb-op` (stock openpilot).
+- **Experimental**: the standard build has AEB off as above, and a second build keeps the camera's
+  AEB and hands it the brakes when it calls for them: `mpurnell1/subaru-long-aeb` (sunnypilot) or
+  `mpurnell1/subaru-long-aeb-op` (stock openpilot).
   On a 2021 Forester it gave the camera the brakes on five real activations, matching stock. A full
   stop with no foot on the pedal has not been logged. On the other cars marked experimental it is the
   same code, and their cameras raise the same collision alerts in comma's public drives (Impreza and
