@@ -1,80 +1,105 @@
 # openpilot longitudinal for Subaru
 
-Branches that let openpilot control gas and brake on Subarus. Stock openpilot does not offer
-this on any Subaru today. It is experimental: read the [disclaimers](DISCLAIMERS.md) first.
+Community branches that let openpilot control gas and brakes on Subarus, in two flavors:
+stock openpilot and sunnypilot. Stock openpilot does not offer longitudinal on any Subaru
+today. This is experimental software for people who are comfortable testing it.
 
-## Your car
+## Status by car
 
-Each row names its branch. The name shown is the sunnypilot flavor; add `-op` for stock
-openpilot (`mpurnell1/subaru-long-op`).
+Every car is built in two flavors, sunnypilot and stock openpilot.
 
-| Car | Years | Branch | Where it stands |
-|---|---|---|---|
-| Forester | 2019-21 | `mpurnell1/subaru-long` | Driven daily for months. Tuned on this car. |
-| Crosstrek, XV | 2020-23 | `mpurnell1/subaru-long` | Tuned on a 2021 Crosstrek, where this port started. |
-| Impreza | 2020-22 | `mpurnell1/subaru-long` | Same platform as the Crosstrek above. No drives reported yet. |
-| Crosstrek, XV | 2018-19 | `mpurnell1/subaru-long` | Runs the 2020-23 Crosstrek's tune. No drives reported yet. |
-| Impreza | 2017-19 | `mpurnell1/subaru-long` | Runs the 2020-23 Crosstrek's tune. No drives reported yet. |
-| Ascent | 2019-21 | `mpurnell1/subaru-long` | Runs the 2020-23 Crosstrek's tune. No drives reported yet. |
-| Outback | 2018-19 | `mpurnell1/subaru-preglobal-long` | In test on a 3.6R: it follows, brakes and stops. A fix for pulling away from a stop is waiting for its next drive. The 3.6 has its own tune; the 2.5 runs the Forester's. |
-| Forester | 2022-24 | `mpurnell1/subaru-forester22-long` | Built, waiting for its first drive. Runs the 2019-21 Forester's tune. |
-| Outback | 2015-17 | none yet | Same messages as the 2018-19 Outback. Needs a drive on stock EyeSight to start. |
-| Forester | 2017-18 | none yet | Same family as the Outbacks above, no data yet. Needs a drive on stock EyeSight to start. |
-| Legacy | 2015-18 | none yet | Same family as the Outbacks above, no data yet. Needs a drive on stock EyeSight to start. |
+| | sunnypilot | stock openpilot |
+|---|---|---|
+| Ready cars | `mpurnell1/subaru-long` | `mpurnell1/subaru-long-op` |
+| Outback 2018-19, in test | `mpurnell1/subaru-preglobal-long` | `mpurnell1/subaru-preglobal-long-op` |
+| Forester 2022-24, in test | `mpurnell1/subaru-forester22-long` | `mpurnell1/subaru-forester22-long-op` |
 
-If your row says "no drives reported yet", yours would be the first. Please
-[share it](SHARING.md), however it went.
+| Model | Years | Longitudinal | Tuned | AEB | Notes |
+|---|---|---|:-:|---|---|
+| Ascent | 2019-21 | Ready | ⬜ | Off | Crosstrek tune |
+| Ascent | 2023+ | Blocked |  |  |  |
+| Crosstrek, XV | 2018-19 | Ready | ⬜ | Off | 2020-23 Crosstrek tune |
+| Crosstrek, XV | 2020-23 | Ready | ✅ | Off |  |
+| Crosstrek | 2024+ | Blocked |  |  |  |
+| Crosstrek Hybrid | 2020 | Not supported |  |  |  |
+| Forester | 2017-18 | Data wanted |  |  |  |
+| Forester | 2019-21 | Ready | ✅ | Off, or experimental |  |
+| Forester | 2022-24 | In test | ⬜ | Off | 2019-21 Forester tune |
+| Forester Hybrid | 2020 | Not supported |  |  |  |
+| Impreza | 2017-19 | Ready | ⬜ | Off | Crosstrek tune |
+| Impreza | 2020-22 | Ready | ✅ | Off | Crosstrek tune |
+| Impreza | 2024+ | Blocked |  |  |  |
+| Legacy | 2015-18 | Data wanted |  |  |  |
+| Legacy | 2020-22 | Blocked |  |  |  |
+| Outback | 2015-17 | Data wanted |  |  |  |
+| Outback | 2018-19 | In test | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
+| Outback | 2020-22 | Blocked |  |  |  |
+| Outback | 2023+ | Blocked |  |  |  |
 
-Not possible today: Outback and Legacy 2020-22, Outback and Ascent 2023 and newer, Crosstrek and
-Impreza 2024 and newer. On these the comma can read the camera's gas and brake commands but
-cannot replace them; keeping the camera running would need a second device wired in at the
-camera. The 2020 Crosstrek and Forester hybrids are not planned.
+What the statuses mean:
 
-## AEB
+- **Ready**: openpilot longitudinal works on this car.
+- **In test**: a first build exists for its first owners to drive.
+- **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
+- **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
+  replace them. Keeping the camera running would need a second device wired in at the camera.
+- **Not supported**: no work planned.
 
-Automatic emergency braking and EyeSight's other collision features do not act while openpilot
-longitudinal is on. They work normally with the toggle off.
+**Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
+Unchecked, the car runs on the tune named in the notes and can feel a little off.
 
-The 2019-21 Forester has a second branch that keeps the camera's AEB and hands it the brakes
-when it calls for them: `mpurnell1/subaru-long-aeb` (`-op` for stock openpilot). On a 2021
-Forester it gave the camera the brakes on five real activations, matching stock. A full stop
-with no foot on the pedal has not been logged, and it has not been driven on any other car.
+What the AEB column means:
+
+- **Off**: automatic emergency braking and EyeSight's other collision features do not act while
+  openpilot longitudinal is on. They work normally with the toggle off.
+- **Experimental**: a second build keeps the camera's AEB and hands it the brakes when it calls for
+  them: `mpurnell1/subaru-long-aeb` (sunnypilot) or `mpurnell1/subaru-long-aeb-op` (stock openpilot).
+  On a 2021 Forester it gave the camera the brakes on five real activations, matching stock. A full
+  stop with no foot on the pedal has not been logged, and it has not been driven on any other car.
+
+## Before you install
+
+Read the [disclaimers](DISCLAIMERS.md). The short version: this is experimental, and AEB is off
+while openpilot longitudinal is on.
 
 ## Installing
 
-1. On the device, uninstall the current software. This resets the device, so let your drives
-   finish uploading first.
-2. Choose custom software and enter `installer.comma.ai/` followed by the branch, for example
-   `installer.comma.ai/mpurnell1/subaru-long`.
+1. In the device's settings, uninstall the current software. This resets the device, so let your
+   drives finish uploading first.
+2. Choose custom software and enter `installer.comma.ai/` followed by the name from the table, for
+   example `installer.comma.ai/mpurnell1/subaru-long`.
 3. Start the car once so the device recognizes it, then turn the car off.
-4. In the Developer settings, turn on **alpha longitudinal**. The toggle only appears after
-   step 3. Without it the car drives exactly as it did before.
-
-Later builds arrive through Settings, Software, check for updates.
+4. In the Developer settings, turn on **alpha longitudinal**. The toggle only appears after step 3,
+   and without it the car drives exactly as it did before.
 
 ## Your first drive
 
-Pick a quiet road. Engage, follow a car to a complete stop if you can, and pull away again.
-Then [share that drive](SHARING.md), however it went. Drives are how a car gets supported and
-tuned.
+Pick a quiet road. Engage, follow a car to a complete stop if you can, and pull away again. Then share that drive,
+however it went.
+
+## Sharing a drive
+
+Drives are how a car gets supported and tuned: stock EyeSight driving, and drives on these
+branches. [How to share one](SHARING.md).
 
 ## Asking for your car
 
-Open a [Car request](../../issues/new?template=request.yml) issue. A stock EyeSight drive
-from your car is the most useful thing you can attach.
+Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a blocked
+car stays blocked until the hardware exists.
 
 ## How it works
 
 The EyeSight camera tells the car how much throttle, engine speed and brake pressure it wants.
-On these cars the comma sits between the camera and the car, so openpilot's commands go in the
-camera's place, in the same format. The numbers that turn "accelerate this much" into throttle
-and brake are measured per car from stock EyeSight driving.
+On the supported cars the comma sits between the camera and the car, so openpilot's commands are
+sent in the camera's place, in the same format. The numbers that turn "accelerate this much" into
+throttle and brake are measured per car from stock EyeSight driving.
 
 ## Credits
 
-The port started from [nathanakalish](https://github.com/nathanakalish)'s work. Steering on the
-2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering port. Stock
-driving data comes from owners and from comma's public
+The global platform port started from [nathanakalish](https://github.com/nathanakalish)'s work.
+Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering
+port. Stock driving data comes from owners and from comma's public
 [commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
 
-The code on these branches is written with the help of an LLM and reviewed and driven by humans.
+The code on these branches is written with the help of an LLM and reviewed and driven by humans
+(including possibly you!).
