@@ -13,27 +13,27 @@ Every car is built in both flavors, sunnypilot and stock openpilot (the `-op` na
 | sunnypilot | `mpurnell1/subaru-long` |
 | stock openpilot | `mpurnell1/subaru-long-op` |
 
-| Model | Years | Longitudinal | Notes |
-|---|---|---|---|
-| Ascent | 2019-21 | Ready, untuned | Crosstrek tune |
-| Ascent | 2023+ | Blocked | |
-| Crosstrek, XV | 2018-19 | Ready, untuned | 2020-23 Crosstrek tune |
-| Crosstrek, XV | 2020-23 | Ready, tuned | |
-| Crosstrek | 2024+ | Blocked | |
-| Crosstrek Hybrid | 2020 | Not supported | |
-| Forester | 2017-18 | Data wanted | |
-| Forester | 2019-21 | Ready, tuned | |
-| Forester | 2022-24 | In test | `subaru-forester22-long`, `subaru-forester22-long-op` |
-| Forester Hybrid | 2020 | Not supported | |
-| Impreza | 2017-19 | Ready, untuned | Crosstrek tune |
-| Impreza | 2020-22 | Ready, tuned | Crosstrek tune |
-| Impreza | 2024+ | Blocked | |
-| Legacy | 2015-18 | Data wanted | |
-| Legacy | 2020-22 | Blocked | |
-| Outback | 2015-17 | Data wanted | |
-| Outback | 2018-19 | In test | `subaru-preglobal-long`, `subaru-preglobal-long-op` |
-| Outback | 2020-22 | Blocked | |
-| Outback | 2023+ | Blocked | |
+| Model | Years | Longitudinal | AEB | Notes |
+|---|---|---|---|---|
+| Ascent | 2019-21 | Ready, untuned | Off | Crosstrek tune |
+| Ascent | 2023+ | Blocked |  |  |
+| Crosstrek, XV | 2018-19 | Ready, untuned | Off | 2020-23 Crosstrek tune |
+| Crosstrek, XV | 2020-23 | Ready, tuned | Off |  |
+| Crosstrek | 2024+ | Blocked |  |  |
+| Crosstrek Hybrid | 2020 | Not supported |  |  |
+| Forester | 2017-18 | Data wanted |  |  |
+| Forester | 2019-21 | Ready, tuned | Off, or experimental |  |
+| Forester | 2022-24 | In test | Off | `subaru-forester22-long`, `subaru-forester22-long-op` |
+| Forester Hybrid | 2020 | Not supported |  |  |
+| Impreza | 2017-19 | Ready, untuned | Off | Crosstrek tune |
+| Impreza | 2020-22 | Ready, tuned | Off | Crosstrek tune |
+| Impreza | 2024+ | Blocked |  |  |
+| Legacy | 2015-18 | Data wanted |  |  |
+| Legacy | 2020-22 | Blocked |  |  |
+| Outback | 2015-17 | Data wanted |  |  |
+| Outback | 2018-19 | In test | Off | `subaru-preglobal-long`, `subaru-preglobal-long-op` |
+| Outback | 2020-22 | Blocked |  |  |
+| Outback | 2023+ | Blocked |  |  |
 
 What the statuses mean:
 
@@ -44,6 +44,15 @@ What the statuses mean:
 - **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
   replace them. Keeping the camera running would need a second device wired in at the camera.
 - **Not supported**: no work planned.
+
+What the AEB column means:
+
+- **Off**: automatic emergency braking and EyeSight's other collision features do not act while
+  openpilot longitudinal is on. They work normally with the toggle off.
+- **Experimental**: a second build keeps the camera's AEB and hands it the brakes when it calls for
+  them: `mpurnell1/subaru-long-aeb` (sunnypilot) or `mpurnell1/subaru-long-aeb-op` (stock openpilot).
+  It has followed the camera's braking through collision warnings on a 2021 Forester. It has not been
+  through a full automatic stop, and it has not been driven on any other car.
 
 Two cars are in test at a time. The next one is picked from the "data wanted" rows that have data.
 
