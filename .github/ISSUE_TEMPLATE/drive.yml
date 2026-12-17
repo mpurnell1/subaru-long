@@ -1,77 +1,36 @@
-name: Share a drive
-description: A stock EyeSight drive, or a drive on one of these branches.
-title: "[Drive] "
+name: Drive
+description: Share a drive, on stock EyeSight or on one of these branches.
 labels: ["drive"]
 body:
   - type: markdown
     attributes:
-      value: Follow the sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916) guide first, so all logs are uploaded and the drive is shared.
-  - type: dropdown
-    id: kind
-    attributes:
-      label: What kind of drive
-      options:
-        - Stock EyeSight doing gas and brake
-        - First drive on one of these branches
-        - A later drive on one of these branches
-    validations:
-      required: true
+      value: Upload all logs for the drive first. The sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916) guide shows how, and how to share it.
   - type: input
     id: car
     attributes:
       label: Car
-      description: Model, year, trim and engine.
-      placeholder: 2023 Forester Wilderness 2.5
+      description: Year, model, trim and engine
+      placeholder: 2023 Forester Wilderness
     validations:
       required: true
   - type: input
     id: software
     attributes:
-      label: Software and branch
-      placeholder: mpurnell1/subaru-long
-    validations:
-      required: true
-  - type: dropdown
-    id: sharing
-    attributes:
-      label: How it is shared
-      options:
-        - Privately, by sharing my device
-        - Public route
+      label: Software
+      description: The branch and commit, or what you run if this is a stock EyeSight drive
+      placeholder: mpurnell1/subaru-long 60bf957
     validations:
       required: true
   - type: input
-    id: when
+    id: drive
     attributes:
-      label: Date and start time of the drive
-      description: Enough to find it if you shared your device privately.
+      label: Drive
+      description: The date and start time if you shared your device privately, or the route ID. This issue is public and a route ID includes your device ID.
       placeholder: Dec 16, 5:40 PM
     validations:
       required: true
-  - type: input
-    id: route
-    attributes:
-      label: Route ID (optional)
-      description: This issue is public, and a route ID contains your device's ID, which makes any drive you have set to public findable. Leave it blank if you shared your device privately, or send it by direct message instead.
-  - type: checkboxes
-    id: contents
-    attributes:
-      label: What is in it
-      options:
-        - label: Highway with a car ahead
-        - label: Highway with no car ahead
-        - label: Stop-and-go traffic
-        - label: A complete stop and pulling away again
-        - label: Hills
   - type: textarea
-    id: happened
+    id: notes
     attributes:
-      label: On a branch, what happened
-      description: Did EyeSight show a fault? Did it stop and pull away? How did gas and brake feel, and where in the drive?
-  - type: checkboxes
-    id: logs
-    attributes:
-      label: Logs
-      options:
-        - label: All logs for this drive are uploaded, not only the small ones.
-          required: true
+      label: What happened
+      description: Anything you noticed and roughly when. EyeSight faults, stops, pulling away, how gas and brake felt.
