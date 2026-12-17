@@ -81,11 +81,11 @@ however it went.
 
 Drives are how a car gets supported and tuned: stock EyeSight driving, and drives on these
 branches. Follow the sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916)
-guide, then open a [Share a drive](../../issues/new?template=drive.yml) issue with the route ID.
+guide, then open a [Drive](../../issues/new?template=drive.yml) issue.
 
 ## Asking for your car
 
-Open a [Request](../../issues/new?template=request.yml) issue. Check the table first: a blocked
+Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a blocked
 car stays blocked until the hardware exists.
 
 ## How it works
