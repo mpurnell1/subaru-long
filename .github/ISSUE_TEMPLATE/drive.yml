@@ -41,12 +41,18 @@ body:
     validations:
       required: true
   - type: input
-    id: route
+    id: when
     attributes:
-      label: Route ID
-      description: From More info on the drive in comma connect.
+      label: Date and start time of the drive
+      description: Enough to find it if you shared your device privately.
+      placeholder: Dec 16, 5:40 PM
     validations:
       required: true
+  - type: input
+    id: route
+    attributes:
+      label: Route ID (optional)
+      description: This issue is public, and a route ID contains your device's ID, which makes any drive you have set to public findable. Leave it blank if you shared your device privately, or send it by direct message instead.
   - type: checkboxes
     id: contents
     attributes:
