@@ -5,7 +5,7 @@ labels: ["drive"]
 body:
   - type: markdown
     attributes:
-      value: Upload all logs for the drive in comma connect first. See "Sharing a drive" in the README.
+      value: Follow [SHARING.md](../blob/main/SHARING.md) first, so all logs are uploaded and the drive is shared.
   - type: dropdown
     id: kind
     attributes:
@@ -44,7 +44,7 @@ body:
     id: route
     attributes:
       label: Route ID
-      description: For a private share, the route's date and time are enough.
+      description: From More info on the drive in comma connect.
     validations:
       required: true
   - type: checkboxes

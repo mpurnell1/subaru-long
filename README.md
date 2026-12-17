@@ -78,27 +78,8 @@ however it went.
 
 ## Sharing a drive
 
-Drives are how cars get supported and tuned. Two kinds are useful:
-
-- **Stock EyeSight driving**: openpilot steering, the car's own cruise doing gas and brake. Highway
-  with and without a car ahead, and stop-and-go traffic, are the most valuable.
-- **Drives on one of these branches**, the first one above all.
-
-How to share:
-
-1. In [comma connect](https://connect.comma.ai), open the drive, go to Files, and upload all logs.
-   The small logs that upload on their own do not contain what is needed.
-2. Share it privately if you can. In comma connect you can share your device with one account,
-   which shows your drives to that account only. The address to share with is given when you open
-   a request.
-3. If you prefer to make a single drive public, anyone with its ID can see its location and
-   speed. Start and end the drive somewhere public, or share only a clip from the middle of it.
-
-The sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a-route/1916) guide
-walks through both options with screenshots.
-
-Then open a [Share a drive](../../issues/new?template=drive.yml) issue. Shared drives are read for
-the car's control data. They are not republished, and you can stop sharing once you hear back.
+Drives are how a car gets supported and tuned: stock EyeSight driving, and drives on these
+branches. [How to share one](SHARING.md).
 
 ## Asking for your car
 
