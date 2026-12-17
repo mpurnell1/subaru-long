@@ -66,8 +66,7 @@ while openpilot longitudinal is on.
 
 1. In the device's settings, uninstall the current software. This resets the device, so let your
    drives finish uploading first.
-2. Choose custom software and enter `installer.comma.ai/` followed by the name from the table, for
-   example `installer.comma.ai/mpurnell1/subaru-long`.
+2. Choose custom software and enter the name from the table, for example `mpurnell1/subaru-long`.
 3. Start the car once so the device recognizes it, then turn the car off.
 4. In the Developer settings, turn on **alpha longitudinal**. The toggle only appears after step 3,
    and without it the car drives exactly as it did before.
