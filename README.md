@@ -6,12 +6,14 @@ today. This is experimental software for people who are comfortable testing it.
 
 ## Status by car
 
-Every car marked **Ready** installs the same branch:
+Every car is built in both flavors. Cars marked **Ready** install:
 
-| | sunnypilot | stock openpilot |
-|---|---|---|
-| Ready cars | `mpurnell1/subaru-long` | coming |
-| Cars in test | by invitation | by invitation |
+| Flavor | Install |
+|---|---|
+| sunnypilot | `mpurnell1/subaru-long` |
+| stock openpilot | `mpurnell1/subaru-long-op` |
+
+Cars in test are by invitation.
 
 | Model | Years | Longitudinal | Notes |
 |---|---|---|---|
@@ -23,7 +25,7 @@ Every car marked **Ready** installs the same branch:
 | Crosstrek Hybrid | 2020 | Not supported | |
 | Forester | 2017-18 | Data wanted | |
 | Forester | 2019-21 | Ready, tuned | |
-| Forester | 2022-24 | In test | sunnypilot and stock |
+| Forester | 2022-24 | In test | |
 | Forester Hybrid | 2020 | Not supported | |
 | Impreza | 2017-19 | Ready, untuned | Crosstrek tune |
 | Impreza | 2020-22 | Ready, tuned | Crosstrek tune |
@@ -31,7 +33,7 @@ Every car marked **Ready** installs the same branch:
 | Legacy | 2015-18 | Data wanted | |
 | Legacy | 2020-22 | Blocked | |
 | Outback | 2015-17 | Data wanted | |
-| Outback | 2018-19 | In test | sunnypilot |
+| Outback | 2018-19 | In test | |
 | Outback | 2020-22 | Blocked | |
 | Outback | 2023+ | Blocked | |
 
