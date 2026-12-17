@@ -18,8 +18,8 @@ Open **More info** and turn **Public access** on. Only this drive becomes visibl
 has its route ID, with its location, speed and times. If that matters to you, start and end the
 drive somewhere public. You can turn public access off again once the drive has been read.
 
-Would rather not make it public? Say so in your issue. You can share your device with a single
-account instead, and you will get the address to use.
+Don't want it public? Say so in your issue and I'll send you an email address to share your
+device with instead.
 
 ## 4. Send the route ID
 
