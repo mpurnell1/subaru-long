@@ -14,7 +14,7 @@ Read these before installing any branch from this project.
   until you park, turn the car off, and open the driver's door for about ten seconds.
 - **Untuned cars can accelerate and brake differently from what you expect.** Check the status
   table for your car.
-- **Cars in progress have had very little driving.** A first build may not hold speed, stop or pull
+- **Cars with no drives reported are untested on the road.** A first build may not hold speed, stop or pull
   away correctly.
 - **Installing erases drives that have not uploaded.** Let anything you want to keep finish
   uploading in comma connect first.
