@@ -24,16 +24,16 @@ All of these now carry the same code, so every car works on every branch of its 
 | Crosstrek, XV | 2020-23 | Ready | ✅ | Experimental |  |
 | Crosstrek | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
-| Forester | 2017-18 | Data wanted |  |  |  |
+| Forester | 2017-18 | Ready | ⬜ | Off | 2019-21 Forester tune, no drives reported yet |
 | Forester | 2019-21 | Ready | ✅ | Experimental |  |
 | Forester | 2022-24 | In progress | ⬜ | Experimental | Own tune from a stock drive |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
 | Impreza | 2017-19 | Ready | ⬜ | Experimental | Crosstrek tune, no drives reported yet |
 | Impreza | 2020-22 | Ready | ✅ | Experimental | Crosstrek tune |
 | Impreza | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
-| Legacy | 2015-18 | Data wanted |  |  |  |
+| Legacy | 2015-18 | Ready | ⬜ | Off | 2019-21 Forester tune, no drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
-| Outback | 2015-17 | Data wanted |  |  |  |
+| Outback | 2015-17 | Ready | ⬜ | Off | 2019-21 Forester tune, no drives reported yet |
 | Outback | 2018-19 | In progress | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | 2023-25 steer, with the car's own cruise |
@@ -42,7 +42,6 @@ Key:
 
 - **Ready**: openpilot longitudinal works on this car.
 - **In progress**: a first build exists for its first owners to drive.
-- **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
 - **Under investigation**: with the standard harness the comma can listen to the camera's gas and brake commands
   on these cars but cannot replace them. Replacing them means rewiring the harness, which gives up
   lateral control. Having both would require a hardware upgrade that has not yet been developed.
