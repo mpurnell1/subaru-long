@@ -64,6 +64,15 @@ AEB column, the most each car supports:
   Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent:
   six; Forester 2022-24: one), but no activation has been logged on this build. A 2020 Ascent has driven it.
 
+## Good to know
+
+- **Follow distance.** The follow-distance buttons on the steering wheel change openpilot's driving
+  personality, which sets how closely it follows. On sunnypilot they move it closer or farther, as you
+  would expect. On stock openpilot either button steps to the next of the three settings.
+- **Hands-on-wheel beeps on the newer cars** (Forester 2022-24, Outback and Ascent 2023+, Crosstrek and
+  Impreza 2024+). If the dash asks for your hands or beeps while openpilot is steering, that is the
+  car's own lane centering timing out. Turn it off with the lane keep button on the steering wheel.
+
 ## Before you install
 
 Read the [disclaimers](DISCLAIMERS.md). The short version: this is experimental, and AEB is off
