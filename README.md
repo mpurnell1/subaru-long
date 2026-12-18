@@ -43,8 +43,9 @@ Key:
 - **Ready**: openpilot longitudinal works on this car.
 - **In progress**: a first build exists for its first owners to drive.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
-- **Blocked**: the comma can listen to the camera's gas and brake commands on these cars but cannot
-  replace them. Keeping the camera running would need a second device wired in at the camera.
+- **Blocked**: with the standard harness the comma can listen to the camera's gas and brake commands
+  on these cars but cannot replace them. Replacing them means rewiring the harness, which gives up
+  lateral control. Having both would require a hardware upgrade that has not yet been developed.
 - **Not supported**: not yet supported by stock openpilot.
 
 **Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
