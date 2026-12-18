@@ -14,27 +14,29 @@ Every car is built in two flavors, sunnypilot and stock openpilot.
 | Outback 2018-19, in progress | `mpurnell1/subaru-preglobal-long` | `mpurnell1/subaru-preglobal-long-op` |
 | Forester 2022-24, in progress | `mpurnell1/subaru-forester22-long` | `mpurnell1/subaru-forester22-long-op` |
 
+All of these now carry the same code, so every car works on every branch of its flavor.
+
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
-| Ascent | 2019-21 | Ready | ⬜ | Experimental | Own tune from stock drives, not driven yet |
-| Ascent | 2023+ | Blocked |  |  |  |
+| Ascent | 2019-21 | Ready | ⬜ | Experimental | Own tune from stock drives |
+| Ascent | 2023+ | Blocked |  |  | The 2023 steers, with the car's own cruise |
 | Crosstrek, XV | 2018-19 | Ready | ⬜ | Experimental | 2020-23 Crosstrek tune, no drives reported yet |
 | Crosstrek, XV | 2020-23 | Ready | ✅ | Experimental |  |
-| Crosstrek | 2024+ | Blocked |  |  |  |
+| Crosstrek | 2024+ | Blocked |  |  | 2024-25 steer, with the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Data wanted |  |  |  |
 | Forester | 2019-21 | Ready | ✅ | Experimental |  |
-| Forester | 2022-24 | In progress | ⬜ | Off | Own tune from a stock drive, not driven yet |
+| Forester | 2022-24 | In progress | ⬜ | Experimental | Own tune from a stock drive |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
 | Impreza | 2017-19 | Ready | ⬜ | Experimental | Crosstrek tune, no drives reported yet |
 | Impreza | 2020-22 | Ready | ✅ | Experimental | Crosstrek tune |
-| Impreza | 2024+ | Blocked |  |  |  |
+| Impreza | 2024+ | Blocked |  |  | 2024-25 steer, with the car's own cruise |
 | Legacy | 2015-18 | Data wanted |  |  |  |
 | Legacy | 2020-22 | Blocked |  |  |  |
 | Outback | 2015-17 | Data wanted |  |  |  |
 | Outback | 2018-19 | In progress | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
 | Outback | 2020-22 | Blocked |  |  |  |
-| Outback | 2023+ | Blocked |  |  |  |
+| Outback | 2023+ | Blocked |  |  | 2023-25 steer, with the car's own cruise |
 
 Key:
 
@@ -59,7 +61,7 @@ AEB column, the most each car supports:
   stop with no foot on the pedal has not been logged. On the other cars marked experimental it is the
   same code, and their cameras raise the same collision alerts in comma's public drives (Impreza and
   Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent:
-  six), but no activation has been logged on this build. A 2020 Ascent has driven it.
+  six; Forester 2022-24: one), but no activation has been logged on this build. A 2020 Ascent has driven it.
 
 ## Before you install
 
@@ -104,7 +106,9 @@ throttle and brake are measured per car from stock EyeSight driving.
 
 The global platform port started from [nathanakalish](https://github.com/nathanakalish)'s work.
 Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering
-port. Stock driving data comes from owners and from comma's public
+port, from his work with [martinl](https://github.com/martinl). Platforms and steering work for the
+newer cars come from [MostlyClueless94](https://github.com/MostlyClueless94)'s SubiPilot, and firmware
+from [StarPilot](https://github.com/StarPilotHQ/StarPilot). Stock driving data comes from owners and from comma's public
 [commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
 
 The code on these branches is written with the help of an LLM and reviewed and driven by humans
