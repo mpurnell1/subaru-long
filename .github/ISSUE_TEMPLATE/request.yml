@@ -4,7 +4,7 @@ labels: ["request"]
 body:
   - type: markdown
     attributes:
-      value: Check the [status table](https://github.com/mpurnell1/subaru-long#status-by-car) and the [disclaimers](https://github.com/mpurnell1/subaru-long/blob/main/DISCLAIMERS.md) first.
+      value: Check the [status table](https://github.com/mpurnell1/subaru-long#1-find-your-car) and the [disclaimers](https://github.com/mpurnell1/subaru-long/blob/main/DISCLAIMERS.md) first.
   - type: input
     id: car
     attributes:
