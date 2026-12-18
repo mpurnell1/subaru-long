@@ -19,10 +19,10 @@ All of these now carry the same code, so every car works on every branch of its 
 | Model | Years | Longitudinal | Tuned | AEB | Notes |
 |---|---|---|:-:|---|---|
 | Ascent | 2019-21 | Ready | ⬜ | Experimental | Own tune from stock drives |
-| Ascent | 2023+ | Blocked |  |  | The 2023 steers, with the car's own cruise |
+| Ascent | 2023+ | Under investigation |  |  | The 2023 steers, with the car's own cruise |
 | Crosstrek, XV | 2018-19 | Ready | ⬜ | Experimental | 2020-23 Crosstrek tune, no drives reported yet |
 | Crosstrek, XV | 2020-23 | Ready | ✅ | Experimental |  |
-| Crosstrek | 2024+ | Blocked |  |  | 2024-25 steer, with the car's own cruise |
+| Crosstrek | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Data wanted |  |  |  |
 | Forester | 2019-21 | Ready | ✅ | Experimental |  |
@@ -30,22 +30,23 @@ All of these now carry the same code, so every car works on every branch of its 
 | Forester Hybrid | 2020 | Not supported |  |  |  |
 | Impreza | 2017-19 | Ready | ⬜ | Experimental | Crosstrek tune, no drives reported yet |
 | Impreza | 2020-22 | Ready | ✅ | Experimental | Crosstrek tune |
-| Impreza | 2024+ | Blocked |  |  | 2024-25 steer, with the car's own cruise |
+| Impreza | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
 | Legacy | 2015-18 | Data wanted |  |  |  |
-| Legacy | 2020-22 | Blocked |  |  |  |
+| Legacy | 2020-22 | Under investigation |  |  |  |
 | Outback | 2015-17 | Data wanted |  |  |  |
 | Outback | 2018-19 | In progress | ⬜ | Off | 3.6 tuned; the 2.5 runs the 2019-21 Forester tune |
-| Outback | 2020-22 | Blocked |  |  |  |
-| Outback | 2023+ | Blocked |  |  | 2023-25 steer, with the car's own cruise |
+| Outback | 2020-22 | Under investigation |  |  |  |
+| Outback | 2023+ | Under investigation |  |  | 2023-25 steer, with the car's own cruise |
 
 Key:
 
 - **Ready**: openpilot longitudinal works on this car.
 - **In progress**: a first build exists for its first owners to drive.
 - **Data wanted**: the car looks portable. A drive on stock EyeSight is the first step, see below.
-- **Blocked**: with the standard harness the comma can listen to the camera's gas and brake commands
+- **Under investigation**: with the standard harness the comma can listen to the camera's gas and brake commands
   on these cars but cannot replace them. Replacing them means rewiring the harness, which gives up
   lateral control. Having both would require a hardware upgrade that has not yet been developed.
+  A rewired harness is being tested first; a drive on stock EyeSight from one of these cars helps.
 - **Not supported**: not yet supported by stock openpilot.
 
 **Tuned** is checked when gas and brake are fitted to that car from stock EyeSight driving data.
@@ -68,7 +69,7 @@ AEB column, the most each car supports:
 
 - **Follow distance.** The follow-distance buttons on the steering wheel change openpilot's driving
   personality, which sets how closely it follows. On sunnypilot they move it closer or farther, as you
-  would expect. On stock openpilot either button steps to the next of the three settings.
+  would expect. On stock openpilot pressing either button cycles through the three options in a loop.
 - **Hands-on-wheel beeps on the newer cars** (Forester 2022-24, Outback and Ascent 2023+, Crosstrek and
   Impreza 2024+). If the dash asks for your hands or beeps while openpilot is steering, that is the
   car's own lane centering timing out. Turn it off with the lane keep button on the steering wheel.
@@ -99,8 +100,8 @@ branches. [How to share one](SHARING.md).
 
 ## Asking for your car
 
-Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a blocked
-car stays blocked until the hardware exists.
+Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a car under
+investigation waits on the harness work described in the key.
 
 A drive in dashcam mode still helps. The device records everything a port starts from, even on a
 car it can't control yet.
