@@ -1,0 +1,70 @@
+# Human-maintained metadata for the README car status table.
+# Model names, years, Ready / Under investigation / Not supported status, and
+# angle-steering support come from opendbc/car/subaru/values.py via
+# scripts/generate_table.py.
+#
+# Valid tune values (for Ready cars): Tuned, Partly tuned, Not yet tuned
+
+SUBARU_ASCENT:
+  tune: Partly tuned
+  aeb: Experimental
+  notes: An owner has driven it
+
+SUBARU_ASCENT_2023:
+  years: 2023+
+
+SUBARU_CROSSTREK_HYBRID: {}
+
+SUBARU_CROSSTREK_2025:
+  years: 2024+
+
+SUBARU_FORESTER_PREGLOBAL:
+  tune: Not yet tuned
+  aeb: Experimental
+  notes: No drives reported yet
+
+SUBARU_FORESTER:
+  tune: Tuned
+  aeb: Experimental
+
+SUBARU_FORESTER_2022:
+  tune: Partly tuned
+  aeb: Experimental
+  notes: An owner has driven it
+
+SUBARU_FORESTER_HYBRID: {}
+
+SUBARU_IMPREZA:
+  tune: Not yet tuned
+  aeb: Experimental
+  notes: No drives reported yet
+
+SUBARU_IMPREZA_2020:
+  tune: Tuned
+  aeb: Experimental
+  notes_by_model:
+    Impreza: Shares its tune with the 2020-23 Crosstrek
+
+SUBARU_LEGACY_PREGLOBAL:
+  tune: Not yet tuned
+  aeb: Experimental
+  notes: No drives reported yet
+
+SUBARU_LEGACY: {}
+
+SUBARU_LEGACY_2025: {}
+
+SUBARU_OUTBACK_PREGLOBAL:
+  tune: Not yet tuned
+  aeb: Experimental
+  notes: No drives reported yet
+
+SUBARU_OUTBACK_PREGLOBAL_2018:
+  tune: Partly tuned
+  aeb: Experimental
+  notes: An owner has driven the 3.6, which has its own tune. The 2.5 is not yet tuned
+
+SUBARU_OUTBACK: {}
+
+SUBARU_OUTBACK_2023:
+  years: 2023+

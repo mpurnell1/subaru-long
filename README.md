@@ -8,6 +8,7 @@ These are community builds of openpilot that control the gas and brakes on Subar
 
 Find your model and year in this table.
 
+<!-- BEGIN:CAR_TABLE -->
 | Model | Years | Longitudinal | Tune | AEB | Notes |
 |---|---|---|---|---|---|
 | Ascent | 2019-21 | Ready | Partly tuned | Experimental | An owner has driven it |
@@ -25,10 +26,12 @@ Find your model and year in this table.
 | Impreza | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Legacy | 2015-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
+| Legacy | 2025 | Under investigation |  |  | Dashcam only |
 | Outback | 2015-17 | Ready | Not yet tuned | Experimental | No drives reported yet |
 | Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6, which has its own tune. The 2.5 is not yet tuned |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |
+<!-- END:CAR_TABLE -->
 
 What the **Longitudinal** column means:
 
@@ -69,7 +72,7 @@ To update later, you do not need to reinstall. With the car off and the device o
 
 For your first drive, pick a quiet road. Turn cruise on and follow a car to a complete stop if you can. When the car ahead moves off, keep your foot off the gas and let the comma pull away on its own.
 
-Then please [share that drive](SHARING.md), whether it went well or not. Shared drives are how I fix problems and tune each model. Drives with stock EyeSight cruise are useful too.
+Then please [share that drive](SHARING.md), whether it went well or not. Shared drives are how I fix problems and tune each model. Drives with stock EyeSight cruise are useful too. If you want to help verify the tune for your model, the sharing page also covers the optional [longitudinal maneuver test](SHARING.md#optional-running-a-longitudinal-maneuver-test).
 
 ## AEB
 
