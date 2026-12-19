@@ -33,7 +33,7 @@ Find your model and year in this table.
 What the **Longitudinal** column means:
 
 - **Ready**: you can install it. Go to step 2.
-- **Under investigation**: you cannot install it yet. On these cars the comma's harness can read EyeSight's gas and brake commands but cannot replace them. Replacing them requires rewiring the harness, and with a rewired harness openpilot can no longer steer. Doing both would need new hardware that does not exist yet. A rewired harness is being tested first. You can help by [sharing a drive](SHARING.md) with stock EyeSight cruise on.
+- **Under investigation**: you cannot install it yet. On these cars the comma's harness can read EyeSight's gas and brake commands but cannot replace them. Replacing them requires rewiring the harness, and with a rewired harness openpilot can no longer steer. Doing both would need new hardware that does not exist yet. A rewired harness is being tested first. If you drive one of these cars and want to help test, open a [Car request](../../issues/new?template=request.yml) issue, or message me on Discord (rattail98). A [shared drive](SHARING.md) with stock EyeSight cruise on helps too.
 - **Not supported**: there is no version for the hybrids.
 
 What the **Tune** column means. The tune is the set of numbers that turns "accelerate this much" into gas and brake for your model:
@@ -93,9 +93,9 @@ How far the Keeps AEB build has been tested:
 
 ## Asking for your car
 
-Check the table first. If your car is under investigation, it is waiting on the harness work described under the table.
+Check the table first. If your car is not in it, open a [Car request](../../issues/new?template=request.yml) issue.
 
-Otherwise, open a [Car request](../../issues/new?template=request.yml) issue.
+If your car is under investigation, open a Car request anyway and say whether you would be willing to test a rewired harness.
 
 A drive in dashcam mode still helps. The device records everything needed to start work on a car, even one it cannot control yet.
 
