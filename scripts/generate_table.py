@@ -25,7 +25,7 @@ def load_opendbc_subaru(opendbc_path: Path):
 
 
 def group_car_docs(car_docs):
-  """Combine Crosstrek and XV on the same platform into one 'Crosstrek, XV' row."""
+  """Combine Crosstrek and XV on the same platform into one 'Crosstrek (aka XV)' row."""
   rows = []
   by_model = {d.model: d.years for d in car_docs}
   used = set()
@@ -33,7 +33,7 @@ def group_car_docs(car_docs):
     if d.model in used:
       continue
     if d.model == "Crosstrek" and "XV" in by_model:
-      rows.append(("Crosstrek, XV", d.years))
+      rows.append(("Crosstrek (aka XV)", d.years))
       used.update({"Crosstrek", "XV"})
     else:
       rows.append((d.model, d.years))
@@ -103,7 +103,7 @@ def build_rows(opendbc_path: Path, meta: dict) -> list[tuple[str, str, str, str,
 
       rows.append((model_name, years_display, long_status, tune, aeb, notes))
 
-  rows.sort(key=lambda r: (r[0].split(",")[0].lower(), start_year(r[1])))
+  rows.sort(key=lambda r: (re.split(r"[,(]", r[0])[0].strip().lower(), start_year(r[1])))
   return rows
 
 

@@ -13,8 +13,8 @@ Find your model and year in this table.
 |---|---|---|---|---|---|
 | Ascent | 2019-21 | Ready | Partly tuned | Experimental | An owner has driven it |
 | Ascent | 2023+ | Under investigation |  |  | Steering works on the 2023, using the car's own cruise |
-| Crosstrek, XV | 2018-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
-| Crosstrek, XV | 2020-23 | Ready | Tuned | Experimental |  |
+| Crosstrek (aka XV) | 2018-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Crosstrek (aka XV) | 2020-23 | Ready | Tuned | Experimental |  |
 | Crosstrek | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
 | Forester | 2017-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
