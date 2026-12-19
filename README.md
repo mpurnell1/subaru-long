@@ -10,23 +10,23 @@ Find your model and year in this table.
 
 | Model | Years | Longitudinal | Tune | AEB | Notes |
 |---|---|---|---|---|---|
-| Ascent | 2019-21 | Ready | Partly | Experimental | An owner has driven it |
+| Ascent | 2019-21 | Ready | Partly tuned | Experimental | An owner has driven it |
 | Ascent | 2023+ | Under investigation |  |  | Steering works on the 2023, using the car's own cruise |
-| Crosstrek, XV | 2018-19 | Ready | Borrowed | Experimental | No drives reported yet |
-| Crosstrek, XV | 2020-23 | Ready | Own | Experimental |  |
+| Crosstrek, XV | 2018-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Crosstrek, XV | 2020-23 | Ready | Tuned | Experimental |  |
 | Crosstrek | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
-| Forester | 2017-18 | Ready | Borrowed | Experimental | No drives reported yet |
-| Forester | 2019-21 | Ready | Own | Experimental |  |
-| Forester | 2022-24 | Ready | Partly | Experimental | An owner has driven it |
+| Forester | 2017-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Forester | 2019-21 | Ready | Tuned | Experimental |  |
+| Forester | 2022-24 | Ready | Partly tuned | Experimental | An owner has driven it |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
-| Impreza | 2017-19 | Ready | Borrowed | Experimental | No drives reported yet |
-| Impreza | 2020-22 | Ready | Own | Experimental | Uses the 2020-23 Crosstrek tune |
+| Impreza | 2017-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Impreza | 2020-22 | Ready | Tuned | Experimental | Shares its tune with the 2020-23 Crosstrek |
 | Impreza | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
-| Legacy | 2015-18 | Ready | Borrowed | Experimental | No drives reported yet |
+| Legacy | 2015-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
-| Outback | 2015-17 | Ready | Borrowed | Experimental | No drives reported yet |
-| Outback | 2018-19 | Ready | Partly | Experimental | An owner has driven the 3.6, which has its own tune. The 2.5 uses a borrowed tune |
+| Outback | 2015-17 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6, which has its own tune. The 2.5 is not yet tuned |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |
 
@@ -38,9 +38,9 @@ What the **Longitudinal** column means:
 
 What the **Tune** column means. The tune is the set of numbers that turns "accelerate this much" into gas and brake for your model:
 
-- **Own**: the tune was measured on this model.
-- **Partly**: part of the tune was measured from one owner's drives. The rest is borrowed from another model. It may feel rough at speeds that owner has not driven.
-- **Borrowed**: the tune comes from another model. The 2015-18 cars use the 2019-21 Forester tune. The 2017-19 Impreza and 2018-19 Crosstrek use the 2020-23 Crosstrek tune. It may feel a little off.
+- **Tuned**: the tune was measured on this model.
+- **Partly tuned**: part of the tune was measured from one owner's drives. The rest comes from another model. It may feel rough at speeds that owner has not driven.
+- **Not yet tuned**: nobody has measured this model yet, so it uses another model's tune. The 2015-18 cars use the 2019-21 Forester's. The 2017-19 Impreza and 2018-19 Crosstrek use the 2020-23 Crosstrek's. It may feel a little off.
 
 The **AEB** column is explained under [AEB](#aeb).
 
