@@ -1,141 +1,114 @@
 # openpilot longitudinal for Subaru
 
-Community builds that let openpilot control gas and brakes on Subarus. Stock openpilot does not
-offer longitudinal on any Subaru today. This is experimental software for people who are
-comfortable testing it.
+These are community builds of openpilot that control the gas and brakes on Subarus. Stock openpilot does not offer this on any Subaru today. The software is experimental. Only install it if you are comfortable testing.
 
-**On most of these builds, EyeSight's automatic emergency braking is off whenever the alpha
-longitudinal toggle is on, even while you are driving the car yourself.** See [AEB](#aeb).
+**Warning: on most of these builds, EyeSight's automatic emergency braking (AEB) does not work while the alpha longitudinal toggle is turned on. That includes times when you are driving the car yourself.** See [AEB](#aeb) for details.
 
-## 1. Find your car
+## 1. Check if your car is supported
+
+Find your model and year in this table.
 
 | Model | Years | Longitudinal | Tune | AEB | Notes |
 |---|---|---|---|---|---|
-| Ascent | 2019-21 | Ready | Partly | Experimental | Driven by an owner |
-| Ascent | 2023+ | Under investigation |  |  | The 2023 steers, with the car's own cruise |
+| Ascent | 2019-21 | Ready | Partly | Experimental | An owner has driven it |
+| Ascent | 2023+ | Under investigation |  |  | Steering works on the 2023, using the car's own cruise |
 | Crosstrek, XV | 2018-19 | Ready | Borrowed | Experimental | No drives reported yet |
 | Crosstrek, XV | 2020-23 | Ready | Own | Experimental |  |
-| Crosstrek | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
+| Crosstrek | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
-| Forester | 2017-18 | Ready | Borrowed | Off | No drives reported yet |
+| Forester | 2017-18 | Ready | Borrowed | Experimental | No drives reported yet |
 | Forester | 2019-21 | Ready | Own | Experimental |  |
-| Forester | 2022-24 | Ready | Partly | Experimental | Driven by an owner |
+| Forester | 2022-24 | Ready | Partly | Experimental | An owner has driven it |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
 | Impreza | 2017-19 | Ready | Borrowed | Experimental | No drives reported yet |
-| Impreza | 2020-22 | Ready | Own | Experimental | Shares the 2020-23 Crosstrek's tune |
-| Impreza | 2024+ | Under investigation |  |  | 2024-25 steer, with the car's own cruise |
-| Legacy | 2015-18 | Ready | Borrowed | Off | No drives reported yet |
+| Impreza | 2020-22 | Ready | Own | Experimental | Uses the 2020-23 Crosstrek tune |
+| Impreza | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
+| Legacy | 2015-18 | Ready | Borrowed | Experimental | No drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
-| Outback | 2015-17 | Ready | Borrowed | Off | No drives reported yet |
-| Outback | 2018-19 | Ready | Partly | Off | The 3.6 is driven by an owner and has its own tune; the 2.5 is borrowed |
+| Outback | 2015-17 | Ready | Borrowed | Experimental | No drives reported yet |
+| Outback | 2018-19 | Ready | Partly | Experimental | An owner has driven the 3.6, which has its own tune. The 2.5 uses a borrowed tune |
 | Outback | 2020-22 | Under investigation |  |  |  |
-| Outback | 2023+ | Under investigation |  |  | 2023-25 steer, with the car's own cruise |
+| Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |
 
-**Longitudinal**
+What the **Longitudinal** column means:
 
-- **Ready**: openpilot longitudinal works on this car. Go to step 2.
-- **Under investigation**: with the standard harness the comma can listen to the camera's gas and
-  brake commands on these cars but cannot replace them. Replacing them means rewiring the harness,
-  which gives up openpilot's steering. Having both needs hardware that has not been developed yet.
-  A rewired harness is being tested first. There is nothing to install yet, but a drive on stock
-  EyeSight from one of these cars helps.
-- **Not supported**: there is no longitudinal port for the hybrids.
+- **Ready**: you can install it. Go to step 2.
+- **Under investigation**: you cannot install it yet. On these cars the comma's harness can read EyeSight's gas and brake commands but cannot replace them. Replacing them requires rewiring the harness, and with a rewired harness openpilot can no longer steer. Doing both would need new hardware that does not exist yet. A rewired harness is being tested first. You can help by [sharing a drive](SHARING.md) with stock EyeSight cruise on.
+- **Not supported**: there is no version for the hybrids.
 
-**Tune**, how well gas and brake are fitted to the car:
+What the **Tune** column means. The tune is the set of numbers that turns "accelerate this much" into gas and brake for your model:
 
-- **Own**: fitted to this car from stock EyeSight driving.
-- **Partly**: some of it is fitted from one owner's drives and the rest is borrowed. Expect rough
-  edges at speeds that owner has not driven.
-- **Borrowed**: runs the nearest car's tune (the 2019-21 Forester's on the 2015-18 cars, the
-  2020-23 Crosstrek's on the 2017-19 Impreza and 2018-19 Crosstrek). It can feel a little off.
+- **Own**: the tune was measured on this model.
+- **Partly**: part of the tune was measured from one owner's drives. The rest is borrowed from another model. It may feel rough at speeds that owner has not driven.
+- **Borrowed**: the tune comes from another model. The 2015-18 cars use the 2019-21 Forester tune. The 2017-19 Impreza and 2018-19 Crosstrek use the 2020-23 Crosstrek tune. It may feel a little off.
 
-## 2. Pick your build
+The **AEB** column is explained under [AEB](#aeb).
 
-Every car marked Ready installs the same build. Two choices change its name: sunnypilot or stock
-openpilot, and whether to try the build that keeps AEB.
+## 2. Choose what to install
 
-| | sunnypilot | stock openpilot |
+If your car is marked Ready, install one of these four. They work for every Ready car.
+
+| | If you want sunnypilot | If you want stock openpilot |
 |---|---|---|
-| Standard, AEB off | `mpurnell1/subaru-long` | `mpurnell1/subaru-long-op` |
-| Keeps AEB, experimental, for cars whose AEB column says Experimental | `mpurnell1/subaru-long-aeb` | `mpurnell1/subaru-long-aeb-op` |
+| **Standard** (AEB does not work while the toggle is on) | `mpurnell1/subaru-long` | `mpurnell1/subaru-long-op` |
+| **Keeps AEB** (experimental) | `mpurnell1/subaru-long-aeb` | `mpurnell1/subaru-long-aeb-op` |
 
-Already on a build named for one car (`subaru-preglobal-long`, `subaru-forester22-long`, or either
-with `-op`)? It is the same software as the standard build and keeps getting the same updates, so
-there is no need to switch.
+If you are not sure, install the Standard one.
 
-## 3. Install
+## 3. Install it
 
-1. In the device's settings, uninstall the current software. This resets the device, so let your
-   drives finish uploading first.
-2. Choose custom software and enter the name from step 2.
-3. Start the car once so the device recognizes it, then turn the car off.
-4. In the Developer settings, turn on **alpha longitudinal**. The toggle only appears after step 3,
-   and without it the car drives exactly as it did before.
+1. Let your drives finish uploading. The next step erases any that have not uploaded.
+2. In the device's settings, uninstall the current software. This resets the device.
+3. Choose custom software and type the name you picked in step 2.
+4. Start the car once so the device recognizes it. Then turn the car off.
+5. Open the Developer settings and turn on **alpha longitudinal**. The toggle only shows up after step 4. Until you turn it on, the comma will not be able to control the gas or brakes.
 
-To update later: with the car off and the device on wifi, open Settings, Software, and check for
-update. No reinstall is needed.
+To update later, you do not need to reinstall. With the car off and the device on wifi, open Settings, then Software, and tap check for update.
 
-## 4. Drive it, then share the drive
+## 4. Drive it and share the drive
 
-Pick a quiet road. Engage, follow a car to a complete stop if you can, and pull away again. Then
-share that drive, however it went.
+For your first drive, pick a quiet road. Turn cruise on and follow a car to a complete stop if you can. When the car ahead moves off, keep your foot off the gas and let the comma pull away on its own.
 
-Drives are how a car gets supported and tuned: stock EyeSight driving, and drives on these
-builds. [How to share one](SHARING.md).
-
-This is one person working in the evenings. Expect a shared drive to be read within a few days.
+Then please [share that drive](SHARING.md), whether it went well or not. Shared drives are how I fix problems and tune each model. Drives with stock EyeSight cruise are useful too.
 
 ## AEB
 
-Read the [disclaimers](DISCLAIMERS.md) before installing.
+Read the [disclaimers](DISCLAIMERS.md) before you install anything.
 
-The AEB column in the table is the most each car supports:
+Step 2 lists two kinds of build: **Standard** and **Keeps AEB**. Every car marked Ready can use either one. That is what **Experimental** means in the table's AEB column.
 
-- **Off**: automatic emergency braking and EyeSight's other collision features do not act while
-  the alpha longitudinal toggle is on. They work normally with the toggle off.
-- **Experimental**: the standard build has AEB off as above. A second build,
-  `mpurnell1/subaru-long-aeb`, keeps the camera's AEB and hands it the brakes when it calls for
-  them.
-  On a 2021 Forester it gave the camera the brakes on five real activations, matching stock. A full
-  stop with no foot on the pedal has not been logged. On the other cars marked Experimental it is the
-  same code, and their cameras raise the same collision alerts in comma's public drives (Impreza and
-  Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent:
-  six; Forester 2022-24: one), but no activation has been logged on this build. A 2020 Ascent has
-  driven it.
+- On the Standard build, automatic emergency braking and EyeSight's other collision features do not work while the alpha longitudinal toggle is on. They work normally when the toggle is off.
+- On the Keeps AEB build (`mpurnell1/subaru-long-aeb`, or `mpurnell1/subaru-long-aeb-op` for stock openpilot), EyeSight can still brake in an emergency. It is experimental.
+
+How far the Keeps AEB build has been tested:
+
+- On a 2021 Forester, EyeSight braked through it on five real activations, the same as it does stock. A full stop with no foot on the pedal has not been recorded.
+- On the 2015-19 Outback, 2015-18 Legacy and 2017-18 Forester, the Keeps AEB build has not been driven yet. It was built from four real EyeSight emergency brakes recorded on a stock 2019 Outback, and checked by replaying those recordings through the code.
+- On the other cars marked Experimental, no activation has been recorded on the Keeps AEB build yet. It is the same code as the 2021 Forester's, and comma's public drives show those cars' cameras raising the same collision alerts (Impreza and Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent: six; Forester 2022-24: one). An owner has driven it on a 2020 Ascent.
 
 ## Good to know
 
-- **Follow distance.** The follow-distance buttons on the steering wheel change openpilot's driving
-  personality, which sets how closely it follows. On sunnypilot they move it closer or farther, as you
-  would expect. On stock openpilot pressing either button cycles through the three options in a loop.
-  The 2017-18 Forester's buttons do not do this.
-- **Hands-on-wheel beeps on the newer cars** (Forester 2022-24, Outback and Ascent 2023+, Crosstrek and
-  Impreza 2024+). If the dash asks for your hands or beeps while openpilot is steering, that is the
-  car's own lane centering timing out. Turn it off with the lane keep button on the steering wheel.
+- **Follow distance.** The follow-distance buttons on the steering wheel change the driving personality on your comma, which decides how closely openpilot follows the car ahead. On sunnypilot, the buttons work as expected: one button moves closer and the other moves farther. On stock openpilot, either button steps through the three settings in a loop. The buttons do not do this on the 2017-18 Forester.
+- **Hands-on-wheel beeps on the newer cars** (Forester 2022-24, Outback and Ascent 2023+, Crosstrek and Impreza 2024+). If the dash asks for your hands or beeps while openpilot is steering, the car's own lane centering is still on and is timing out. Press the lane keep button on the steering wheel once to turn it off.
 
 ## Asking for your car
 
-Open a [Car request](../../issues/new?template=request.yml) issue. Check the table first: a car under
-investigation waits on the harness work described under the table.
+Check the table first. If your car is under investigation, it is waiting on the harness work described under the table.
 
-A drive in dashcam mode still helps. The device records everything a port starts from, even on a
-car it can't control yet.
+Otherwise, open a [Car request](../../issues/new?template=request.yml) issue.
+
+A drive in dashcam mode still helps. The device records everything needed to start work on a car, even one it cannot control yet.
 
 ## How it works
 
-The EyeSight camera tells the car how much throttle, engine speed and brake pressure it wants.
-On the supported cars the comma sits between the camera and the car, so openpilot's commands are
-sent in the camera's place, in the same format. The numbers that turn "accelerate this much" into
-throttle and brake are measured per car from stock EyeSight driving.
+The EyeSight camera tells the car how much throttle, engine speed and brake pressure it wants. On the supported cars the comma sits between the camera and the car, so openpilot's commands are sent in the camera's place, in the same format. The numbers that turn "accelerate this much" into throttle and brake are measured per car from stock EyeSight driving.
 
 ## Credits
 
-The global platform port started from [nathanakalish](https://github.com/nathanakalish)'s work.
-Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering
-port, from his work with [martinl](https://github.com/martinl). Platforms and steering work for the
-newer cars come from [MostlyClueless94](https://github.com/MostlyClueless94)'s SubiPilot, and firmware
-from [StarPilot](https://github.com/StarPilotHQ/StarPilot). Stock driving data comes from owners and from comma's public
-[commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
+- The global platform port started from [nathanakalish](https://github.com/nathanakalish)'s work.
+- Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering port, from his work with [martinl](https://github.com/martinl).
+- Platforms and steering work for the newer cars come from [MostlyClueless94](https://github.com/MostlyClueless94)'s SubiPilot.
+- Firmware versions come from [StarPilot](https://github.com/StarPilotHQ/StarPilot).
+- Stock driving data comes from owners and from comma's public [commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
 
-The code on these builds is written with the help of an LLM and reviewed and driven by humans
-(including possibly you!).
+The code on these builds is written with the help of an LLM and reviewed and driven by humans (including possibly you!).
