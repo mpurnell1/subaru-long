@@ -28,7 +28,7 @@ Find your model and year in this table.
 | Legacy | 2020-22 | Under investigation |  |  |  |
 | Legacy | 2025 | Under investigation |  |  | Dashcam only |
 | Outback | 2015-17 | Ready | Not yet tuned | Experimental | No drives reported yet |
-| Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6, which has its own tune. The 2.5 is not yet tuned |
+| Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6L engine, which has its own tune. The 2.5L engine is not yet tuned |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |
 <!-- END:CAR_TABLE -->

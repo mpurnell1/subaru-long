@@ -62,7 +62,7 @@ SUBARU_OUTBACK_PREGLOBAL:
 SUBARU_OUTBACK_PREGLOBAL_2018:
   tune: Partly tuned
   aeb: Experimental
-  notes: An owner has driven the 3.6, which has its own tune. The 2.5 is not yet tuned
+  notes: An owner has driven the 3.6L engine, which has its own tune. The 2.5L engine is not yet tuned
 
 SUBARU_OUTBACK: {}
 
