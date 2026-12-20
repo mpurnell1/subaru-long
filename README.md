@@ -13,16 +13,16 @@ Find your model and year in this table.
 |---|---|---|---|---|---|
 | Ascent | 2019-21 | Ready | Partly tuned | Experimental | An owner has driven it |
 | Ascent | 2023+ | Under investigation |  |  | Steering works on the 2023, using the car's own cruise |
-| Crosstrek (aka XV) | 2018-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
-| Crosstrek (aka XV) | 2020-23 | Ready | Tuned | Experimental |  |
+| Crosstrek (aka XV) | 2018-19 | Ready | Partly tuned | Experimental | Measured from public stock drives; no openpilot long drives reported yet |
+| Crosstrek (aka XV) | 2020-23 | Ready | Tuned | Experimental | Separate 2.0L and 2.5L tunes selected by engine firmware |
 | Crosstrek | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
-| Forester | 2017-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Forester | 2017-18 | Ready | Partly tuned | Experimental | Checked on stock drives (12-36 m/s); no openpilot long drives reported yet |
 | Forester | 2019-21 | Ready | Tuned | Experimental |  |
-| Forester | 2022-24 | Ready | Partly tuned | Experimental | An owner has driven it |
+| Forester | 2022-24 | Ready | Partly tuned | Experimental | An owner has driven it; highway RPM hold extended to 28 m/s |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
-| Impreza | 2017-19 | Ready | Not yet tuned | Experimental | No drives reported yet |
-| Impreza | 2020-22 | Ready | Tuned | Experimental | Shares its tune with the 2020-23 Crosstrek |
+| Impreza | 2017-19 | Ready | Partly tuned | Experimental | Measured from public stock drives; no openpilot long drives reported yet |
+| Impreza | 2020-22 | Ready | Tuned | Experimental | Uses the 2.0L tune measured from 2020-23 stock drives |
 | Impreza | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Legacy | 2015-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
@@ -42,8 +42,8 @@ What the **Longitudinal** column means:
 What the **Tune** column means. The tune is the set of numbers that turns "accelerate this much" into gas and brake for your model:
 
 - **Tuned**: the tune was measured on this model.
-- **Partly tuned**: part of the tune was measured from one owner's drives. The rest comes from another model. It may feel rough at speeds that owner has not driven.
-- **Not yet tuned**: nobody has measured this model yet, so it uses another model's tune. The 2015-18 cars use the 2019-21 Forester's. The 2017-19 Impreza and 2018-19 Crosstrek use the 2020-23 Crosstrek's. It may feel a little off.
+- **Partly tuned**: part of the tune was measured from stock or owner drives, and the rest comes from another model. It may feel rough at speeds that have not been driven with openpilot yet.
+- **Not yet tuned**: nobody has measured this model yet, so it uses the 2019-21 Forester's tune. It may feel a little off.
 
 The **AEB** column is explained under [AEB](#aeb).
 

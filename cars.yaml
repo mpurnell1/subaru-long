@@ -19,9 +19,9 @@ SUBARU_CROSSTREK_2025:
   years: 2024+
 
 SUBARU_FORESTER_PREGLOBAL:
-  tune: Not yet tuned
+  tune: Partly tuned
   aeb: Experimental
-  notes: No drives reported yet
+  notes: Checked on stock drives (12-36 m/s); no openpilot long drives reported yet
 
 SUBARU_FORESTER:
   tune: Tuned
@@ -30,20 +30,21 @@ SUBARU_FORESTER:
 SUBARU_FORESTER_2022:
   tune: Partly tuned
   aeb: Experimental
-  notes: An owner has driven it
+  notes: An owner has driven it; highway RPM hold extended to 28 m/s
 
 SUBARU_FORESTER_HYBRID: {}
 
 SUBARU_IMPREZA:
-  tune: Not yet tuned
+  tune: Partly tuned
   aeb: Experimental
-  notes: No drives reported yet
+  notes: Measured from public stock drives; no openpilot long drives reported yet
 
 SUBARU_IMPREZA_2020:
   tune: Tuned
   aeb: Experimental
   notes_by_model:
-    Impreza: Shares its tune with the 2020-23 Crosstrek
+    Crosstrek (aka XV): Separate 2.0L and 2.5L tunes selected by engine firmware
+    Impreza: Uses the 2.0L tune measured from 2020-23 stock drives
 
 SUBARU_LEGACY_PREGLOBAL:
   tune: Not yet tuned
