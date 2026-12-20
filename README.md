@@ -17,7 +17,7 @@ Find your model and year in this table.
 | Crosstrek (aka XV) | 2020-23 | Ready | Tuned | Experimental | Separate 2.0L and 2.5L tunes selected by engine firmware |
 | Crosstrek | 2024+ | Under investigation |  |  | Steering works on the 2024-25, using the car's own cruise |
 | Crosstrek Hybrid | 2020 | Not supported |  |  |  |
-| Forester | 2017-18 | Ready | Partly tuned | Experimental | Checked on stock drives (12-36 m/s); no openpilot long drives reported yet |
+| Forester | 2017-18 | Ready | Partly tuned | Experimental | RPM hold measured from stock drives (12-36 m/s); no openpilot long drives reported yet |
 | Forester | 2019-21 | Ready | Tuned | Experimental |  |
 | Forester | 2022-24 | Ready | Partly tuned | Experimental | An owner has driven it; highway RPM hold extended to 28 m/s |
 | Forester Hybrid | 2020 | Not supported |  |  |  |
@@ -27,7 +27,7 @@ Find your model and year in this table.
 | Legacy | 2015-18 | Ready | Not yet tuned | Experimental | No drives reported yet |
 | Legacy | 2020-22 | Under investigation |  |  |  |
 | Legacy | 2025 | Under investigation |  |  | Dashcam only |
-| Outback | 2015-17 | Ready | Not yet tuned | Experimental | No drives reported yet |
+| Outback | 2015-17 | Ready | Partly tuned | Experimental | 2017 3.6L engine uses the H6 tune (measured from stock drives). The 2.5L engine is not yet tuned |
 | Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6L engine, which has its own tune. The 2.5L engine is not yet tuned |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |

@@ -21,7 +21,7 @@ SUBARU_CROSSTREK_2025:
 SUBARU_FORESTER_PREGLOBAL:
   tune: Partly tuned
   aeb: Experimental
-  notes: Checked on stock drives (12-36 m/s); no openpilot long drives reported yet
+  notes: RPM hold measured from stock drives (12-36 m/s); no openpilot long drives reported yet
 
 SUBARU_FORESTER:
   tune: Tuned
@@ -56,9 +56,9 @@ SUBARU_LEGACY: {}
 SUBARU_LEGACY_2025: {}
 
 SUBARU_OUTBACK_PREGLOBAL:
-  tune: Not yet tuned
+  tune: Partly tuned
   aeb: Experimental
-  notes: No drives reported yet
+  notes: 2017 3.6L engine uses the H6 tune (measured from stock drives). The 2.5L engine is not yet tuned
 
 SUBARU_OUTBACK_PREGLOBAL_2018:
   tune: Partly tuned
