@@ -24,8 +24,8 @@ The sunnypilot forum's [Share a Route](https://community.sunnypilot.ai/t/share-a
 
 A longitudinal maneuver test runs a short, repeatable set of acceleration and braking steps so we can check how closely your car tracks requests from a stop and at 20 mph.
 
-1. Find a quiet, flat, straight road with no traffic around you.
-2. In Developer settings, turn on **Longitudinal Maneuver Mode**.
+1. Find a quiet, flat, straight road with no traffic around you. The full suite takes about 1 mile if run straight through, or you can disengage between maneuvers and turn around.
+2. While offroad (car off), open Developer settings and turn on **Longitudinal Maneuver Mode**, then start the car.
 3. Engage cruise and raise your cruise set speed above **34 mph (54 km/h)** before starting. EyeSight brakes for its own set speed if it is set lower; the device screen will remind you if it needs to go higher.
 4. Let the device step through the maneuvers, keeping your foot ready to take over at any time.
 5. Turn **Longitudinal Maneuver Mode** back off when finished, then upload and share the route using steps 1 to 3 above.
