@@ -28,7 +28,7 @@ Find your model and year in this table.
 | Legacy | 2020-22 | Under investigation |  |  |  |
 | Legacy | 2025 | Under investigation |  |  | Dashcam only |
 | Outback | 2015-17 | Ready | Partly tuned | Experimental | 2017 3.6L engine uses the H6 tune (measured from stock drives). The 2.5L engine is not yet tuned |
-| Outback | 2018-19 | Ready | Partly tuned | Experimental | An owner has driven the 3.6L engine, which has its own tune. The 2.5L engine is not yet tuned |
+| Outback | 2018-19 | Ready | Partly tuned | Experimental | Owners have driven both the 3.6L and 2.5L engines, each with its own tune |
 | Outback | 2020-22 | Under investigation |  |  |  |
 | Outback | 2023+ | Under investigation |  |  | Steering works on the 2023-25, using the car's own cruise |
 <!-- END:CAR_TABLE -->
@@ -85,9 +85,8 @@ Step 2 lists two kinds of build: **Standard** and **Keeps AEB**. Every car marke
 
 How far the Keeps AEB build has been tested:
 
-- On a 2021 Forester, EyeSight braked through it on five real activations, the same as it does stock. A full stop with no foot on the pedal has not been recorded.
-- On the 2015-19 Outback, 2015-18 Legacy and 2017-18 Forester, the Keeps AEB build has not been driven yet. It was built from four real EyeSight emergency brakes recorded on a stock 2019 Outback, and checked by replaying those recordings through the code.
-- On the other cars marked Experimental, no activation has been recorded on the Keeps AEB build yet. It is the same code as the 2021 Forester's, and comma's public drives show those cars' cameras raising the same collision alerts (Impreza and Crosstrek 2017-19: nine, two of them full AEB stops; Crosstrek and Impreza 2020-23: seven; Ascent: six; Forester 2022-24: one). An owner has driven it on a 2020 Ascent.
+- **Global models (Forester 2019-24, Crosstrek and Impreza 2017-23, Ascent 2019-21):** EyeSight braked normally through the Keeps AEB build on real activations on a 2021 Forester (five events) and a 2020 Ascent (one heavy braking event). All of these models share the same pass-through code and raise the same EyeSight collision signals in stock drives, though a full stop to 0 mph with no foot on the pedal has not been recorded yet.
+- **Pre-global models (Outback 2015-19, Legacy 2015-18, Forester 2017-18):** Driven on a 2019 Outback. The pass-through logic was built and replay-verified from four real EyeSight emergency brakes on a stock 2019 Outback, though a live activation on the Keeps AEB build has not been recorded yet.
 
 ## Good to know
 
@@ -112,6 +111,7 @@ The EyeSight camera tells the car how much throttle, engine speed and brake pres
 - Steering on the 2022-24 Forester is [jacobwaller](https://github.com/jacobwaller)'s angle steering port, from his work with [martinl](https://github.com/martinl).
 - Platforms and steering work for the newer cars come from [MostlyClueless94](https://github.com/MostlyClueless94)'s SubiPilot.
 - Firmware versions come from [StarPilot](https://github.com/StarPilotHQ/StarPilot).
+- The 2018-19 Outback 2.5i longitudinal tune, pre-global brake-lamp fault fix, and pre-global AEB pass-through work come from [jubilant-slips](https://github.com/jubilant-slips).
 - Stock driving data comes from owners and from comma's public [commaCarSegments](https://huggingface.co/datasets/commaai/commaCarSegments) dataset.
 
 The code on these builds is written with the help of an LLM and reviewed and driven by humans (including possibly you!).
