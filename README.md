@@ -36,7 +36,7 @@ Find your model and year in this table.
 What the **Longitudinal** column means:
 
 - **Ready**: you can install it. Go to step 2.
-- **Under investigation**: you cannot install it yet. On these cars the comma's harness can read EyeSight's gas and brake commands but cannot replace them. Replacing them requires rewiring the harness, and with a rewired harness openpilot can no longer steer. Doing both would need new hardware that does not exist yet. A rewired harness is being tested first. If you drive one of these cars and want to help test, open a [Car request](../../issues/new?template=request.yml) issue, or message me on Discord (rattail98). A [shared drive](SHARING.md) with stock EyeSight cruise on helps too.
+- **Under investigation**: the install in step 2 does not work on these cars. The comma's normal harness can read EyeSight's gas and brake commands but cannot replace them. Replacing them takes a second harness with some of its wires moved, plus a Red Panda so openpilot can still steer. That setup is now open for testing: the [Gen2 install guide](https://github.com/mpurnell1/sunnypilot/blob/subaru-gen2-long/docs/SUBARU_GEN2_INSTALL.md) lists the cars it covers, the parts to buy and the steps. On the 2023 and newer cars openpilot controls the gas only, and EyeSight does the braking. If you drive one of these cars and want to help test, open a [Car request](../../issues/new?template=request.yml) issue, or message me on Discord (rattail98). A [shared drive](SHARING.md) with stock EyeSight cruise on helps too.
 - **Not supported**: there is no version for the hybrids.
 
 What the **Tune** column means. The tune is the set of numbers that turns "accelerate this much" into gas and brake for your model:
